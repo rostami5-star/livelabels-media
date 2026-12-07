@@ -49,6 +49,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [Live Labels vs NotBot: price and features](https://livelabels.app/live-labels-vs-notbot.html): Chrome extension vs desktop app, prices, trials and platforms, sourced
 - [Label printers for live selling: which ones work and how to connect them](https://livelabels.app/label-printers-for-live-selling.html): printers with built-in settings, label sizes, USB vs Bluetooth, setup
 - [Live Labels troubleshooting: labels not printing and other fixes](https://livelabels.app/troubleshooting.html): missed sales, sideways or blank labels, Bluetooth, print dialog, license keys
 - [How to auto-print labels during a Whatnot live show](https://livelabels.app/whatnot-auto-print-labels.html): setup steps, what prints, printer support, FAQ
@@ -195,6 +196,7 @@ Chrome Web Store review, November 2026
 
 ## Guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
@@ -210,6 +212,103 @@ Chrome Web Store review, November 2026
 ## Follow for live-selling tips
 
 Packing, printing and show tips every week on Instagram @livelabels.app, TikTok @livelabels.app and YouTube @livelabels.
+
+---
+Source: https://livelabels.app/live-labels-vs-notbot.html
+
+← Live Labels
+
+# Live Labels vs NotBot
+
+By Amir Rostami, a Whatnot and eBay seller and the maker of Live Labels. Updated December 7, 2026.
+
+Live Labels is a Chrome extension: it runs in the Chrome you already use, costs $10/month or $99/year after a free trial with no card, and prints a box number for each buyer. NotBot is a desktop app for Mac and Windows with its own browser, costs $30/month after a 7-day trial that needs a card, and adds District, Buy It Now on eBay Live and Poshmark, card-break labels and show reports.
+
+Add Live Labels to Chrome – free for 14 days or 3 shows Then $10/month or $99/year, unlimited labels. No card needed to start.
+
+## Side by side
+
+|  | Live Labels | NotBot |
+| What it is | Chrome extension with a side panel | Desktop app with a built-in browser; running the show in Chrome is a beta option ( docs ) |
+| Computers | Any computer with Chrome | macOS 12 or later, Windows 10 or 11 ( notbot ) |
+| Price | $10/month or $99/year, unlimited labels | $30/month, no per-label fees; no yearly plan shown ( notbot ) |
+| Cost for a year | $99 (yearly) or $120 (monthly) | $360 (monthly) |
+| Free trial | 14 days or your first 3 show days, whichever is longer; no card | 7 days; a credit or debit card is needed, charged when the trial ends ( docs ) |
+| Account to start | No; a license key after you subscribe | Yes, an account with an active trial or subscription ( docs ) |
+| Whatnot | Auction wins and sales | Full support, including accepted offers, giveaways, payment-failure labels and raids ( docs ) |
+| TikTok Shop | Auction wins and sales from the streamer dashboard | Auction wins, Buy It Now purchases, failed payments; no giveaways or accepted offers ( docs ) |
+| eBay Live | Auctions; Buy It Now not read yet | Auctions, Buy It Now, flash sales, failed payments, raids; no giveaways ( docs ) |
+| Poshmark | Posh Show auctions; Buy Now and giveaways not read yet | Auctions, Buy Now sales, giveaways; no payment failures ( docs ) |
+| Other sites | Palmstreet (beta); you can add other live-selling sites in Settings | District ( docs ) |
+| Per-buyer grouping | A box number per buyer on every label, automatically | Buyer numbers; print modes for an item label per sale, a box label per buyer, or both ( docs ) |
+| What prints | Lot number, buyer, item, price, box number, date, header text and your logo (each optional) | Item labels with item, buyer and sale type; box labels with box number and username ( docs ) |
+| Label sizes | 2″ × 1″ up to 4″ × 6″, or custom | 1×1, 2×1, 1×3, 2×3 (default), 4×6 ( docs ) |
+| Printers | USB and Bluetooth straight from Chrome; any installed printer through Chrome's print dialog; QZ Tray or PrintNode optional | Any printer the computer can print to ( FAQ ) |
+| Extras | Show controls (beta) from hotkeys or a Stream Deck; auto-print of downloaded shipping labels; sale messages read in 7 languages | Card-break spot labels, giveaway log, CSV/PDF reports, read chat aloud, winner popups ( notbot ) |
+| Where your sales are kept | In your browser; no ads, analytics or tracking | On your computer; cloud sync is off until you turn it on ( docs ) |
+NotBot facts are from NotBot's own website and help docs, checked December 7, 2026 (docs updated December 2, 2026, for NotBot 1.4.9 and later). Prices in US dollars before tax.
+
+## Which one fits you
+
+- Live Labels if you want the lowest price with unlimited labels, nothing to download or sign up for, a trial without a card, your logo and a box number on every label, or you sell from a Chromebook or a Linux computer.
+- NotBot if you sell on District, need Buy It Now labels on eBay Live or Poshmark, run Whatnot card breaks and want spot labels, or want show reports and a desktop app with its own browser.
+
+## What it costs over a year
+
+Live Labels costs $99 a year on the yearly plan, or $120 paying monthly. NotBot costs $360 a year at $30 a month; its site shows no yearly plan. Neither charges per label.
+
+## Switching from NotBot to Live Labels
+
+- Add Live Labels to Chrome. The side panel asks where you sell live and walks you through it.
+- Run the printer setup wizard with the printer you already use. Test prints are always free.
+- Open your show in Chrome on the same computer and turn on Auto-print.
+- Before your first show, run the 2-minute test on any live show: it shows sales coming in and prints nothing.
+
+## Sources
+
+- NotBot product page
+- NotBot docs: create your account and start your free trial
+- NotBot docs: platform support
+- NotBot docs: print modes
+- NotBot docs: label sizes
+- NotBot docs: run your show in Chrome (beta)
+- NotBot docs: privacy
+
+## Frequently asked questions
+
+### What is the difference between Live Labels and NotBot?
+
+Live Labels is a Chrome extension that costs $10/month or $99/year after a free trial of 14 days or your first 3 show days, with no card. NotBot is a desktop app for Mac and Windows with its own browser that costs $30/month after a 7-day trial that needs a card.
+
+### Is Live Labels cheaper than NotBot?
+
+Yes. Live Labels is $99 a year or $10 a month; NotBot is $30 a month, or $360 a year. Both have unlimited labels.
+
+### Does Live Labels support District?
+
+Not as a built-in site. Live Labels has built-in support for Whatnot, TikTok Shop, eBay Live and Poshmark, with Palmstreet in beta, and you can add other live-selling sites in Settings.
+
+### Does Live Labels need a desktop app?
+
+No. It runs inside Chrome on any computer. Labels print straight from Chrome to USB and Bluetooth label printers, or to any installed printer through Chrome's print dialog.
+
+### Can I use the same printer I used with NotBot?
+
+Usually yes. Live Labels has built-in settings for KNAON, JADENS, Nelko, Rongta, Phomemo, MUNBYN, POLONO, iDPRT, Rollo, Arkscan, Zebra, DYMO and Brother QL, and any printer installed on your computer works through Chrome's print dialog.
+
+### Is Live Labels affiliated with NotBot or MellowState?
+
+No. Live Labels is made by Element 79/47, LLC. NotBot is made by MellowState. Live Labels is also not affiliated with Whatnot, TikTok, eBay or Poshmark.
+
+## More guides
+
+- Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
+- Live Labels vs Hot-Label
+- Label printers for live selling
+- Live Labels troubleshooting
+- How to auto-print labels during a Whatnot live show
+- Live Labels home: features, printers and pricing
+Last updated December 7, 2026. Live Labels is an independent Chrome extension by Element 79/47, LLC and is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark. Printer brand names belong to their owners and are used only to describe compatibility. Terms · Privacy · Refunds
 
 ---
 Source: https://livelabels.app/label-printers-for-live-selling.html
@@ -304,6 +403,7 @@ No. Printer brand names belong to their owners and are used only to describe com
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
@@ -457,6 +557,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
@@ -528,6 +629,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Auto-print sale labels for TikTok Shop LIVE
@@ -596,6 +698,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
@@ -657,6 +760,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
@@ -714,6 +818,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
@@ -768,6 +873,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
@@ -846,6 +952,7 @@ One-on-one: Live Labels vs Hot-Label · Selling on eBay Live: eBay Live label pr
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Printing live-sale labels: by hand, desktop app or Chrome extension
@@ -921,6 +1028,7 @@ Try Live Labels free
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
@@ -992,6 +1100,7 @@ Try Live Labels free
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
@@ -1052,6 +1161,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
