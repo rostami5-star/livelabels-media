@@ -2,7 +2,7 @@
 
 > Live Labels is a Chrome extension for live sellers. The moment an item sells in a Whatnot, TikTok Shop or eBay Live show, it prints a label on the seller's thermal label printer with the lot number, buyer username, item, price, the buyer's box number and the seller's logo. Free for 14 days or your first 3 show days, whichever is longer, then $10/month or $99/year. Independent; not affiliated with Whatnot, TikTok or eBay.
 
-Not to be confused with other tools that have "Live Labels" in their name. This one is published on the Chrome Web Store as "Live Labels: Auto-Print Sale Labels for Live Sellers" (ID cecmkcfgmebadhpbkjlhcmnnokbjkfke) and posts on Instagram and TikTok as @livelabels.app.
+Not to be confused with other tools that have "Live Labels" in their name. It is also unrelated to "Label LIVE", a Mac label-design app. This one is published on the Chrome Web Store as "Live Labels: Auto-Print Sale Labels for Live Sellers" (ID cecmkcfgmebadhpbkjlhcmnnokbjkfke) and posts on Instagram and TikTok as @livelabels.app.
 
 ## How it works
 
@@ -39,6 +39,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke): install
 - [Instagram @livelabels.app](https://www.instagram.com/livelabels.app/): weekly live-selling tips
 - [TikTok @livelabels.app](https://www.tiktok.com/@livelabels.app)
+- [YouTube @livelabels](https://www.youtube.com/@livelabels): demos and live-selling tips
 
 ## Guides
 
