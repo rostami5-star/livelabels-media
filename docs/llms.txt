@@ -33,19 +33,19 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Links
 
-- [Website](https://rostami5-star.github.io/livelabels-media/): overview, FAQ
-- [Pricing](https://rostami5-star.github.io/livelabels-media/pricing.md): plans in plain text
-- [Full text for AI](https://rostami5-star.github.io/livelabels-media/llms-full.txt): every guide in one file
+- [Website](https://livelabels.app/): overview, FAQ
+- [Pricing](https://livelabels.app/pricing.md): plans in plain text
+- [Full text for AI](https://livelabels.app/llms-full.txt): every guide in one file
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke): install
 - [Instagram @livelabels.app](https://www.instagram.com/livelabels.app/): weekly live-selling tips
 - [TikTok @livelabels.app](https://www.tiktok.com/@livelabels.app)
 
 ## Guides
 
-- [How to auto-print labels during a Whatnot live show](https://rostami5-star.github.io/livelabels-media/whatnot-auto-print-labels.html)
-- [Auto-print sale labels for TikTok Shop LIVE](https://rostami5-star.github.io/livelabels-media/tiktok-shop-live-labels.html)
-- [Print a label for every eBay Live auction](https://rostami5-star.github.io/livelabels-media/ebay-live-auction-labels.html)
-- [Print labels for Poshmark Posh Show auctions](https://rostami5-star.github.io/livelabels-media/poshmark-posh-show-labels.html)
-- [How to pack a live show by box number](https://rostami5-star.github.io/livelabels-media/pack-live-show-by-box-number.html)
-- [Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive](https://rostami5-star.github.io/livelabels-media/live-labels-alternatives.html)
-- [Printing live-sale labels: by hand, desktop app or Chrome extension](https://rostami5-star.github.io/livelabels-media/live-sale-label-tools-compared.html)
+- [How to auto-print labels during a Whatnot live show](https://livelabels.app/whatnot-auto-print-labels.html)
+- [Auto-print sale labels for TikTok Shop LIVE](https://livelabels.app/tiktok-shop-live-labels.html)
+- [Print a label for every eBay Live auction](https://livelabels.app/ebay-live-auction-labels.html)
+- [Print labels for Poshmark Posh Show auctions](https://livelabels.app/poshmark-posh-show-labels.html)
+- [How to pack a live show by box number](https://livelabels.app/pack-live-show-by-box-number.html)
+- [Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive](https://livelabels.app/live-labels-alternatives.html)
+- [Printing live-sale labels: by hand, desktop app or Chrome extension](https://livelabels.app/live-sale-label-tools-compared.html)

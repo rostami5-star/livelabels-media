@@ -1,3 +1,3 @@
 # Live Labels website
 
-Source of https://rostami5-star.github.io/livelabels-media/ (GitHub Pages: main branch, /docs folder).
+Source of https://livelabels.app/ (GitHub Pages: main branch, /docs folder).
