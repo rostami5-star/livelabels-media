@@ -2,16 +2,16 @@
 
 > Live Labels is a Chrome extension for live sellers. The moment an item sells in a Whatnot, TikTok Shop, eBay Live or Poshmark show, it prints a label on the seller's thermal label printer with the lot number, buyer username, item, price, the buyer's box number and the seller's logo. Free for 14 days or your first 3 show days (whichever is longer) with no credit card, then $10/month or $99/year. Independent; not affiliated with Whatnot, TikTok, eBay or Poshmark.
 
-Not to be confused with other tools that have "Live Labels" in their name. It is also unrelated to "Label LIVE", a Mac label-design app. This one is published on the Chrome Web Store as "Live Labels: Auto-Print Sale Labels for Live Sellers" (ID cecmkcfgmebadhpbkjlhcmnnokbjkfke) and posts on Instagram and TikTok as @livelabels.app.
+Not to be confused with other tools that have "Live Labels" in their name. It is also unrelated to "Label LIVE", a Mac label-design app. This one is published on the Chrome Web Store as "Live Labels: Auto-Print Sale Labels for Live Sellers" (ID cecmkcfgmebadhpbkjlhcmnnokbjkfke) and posts on Instagram and TikTok as @livelabels.app and on YouTube as @livelabels.
 
-## How it works
+**How it works**
 
 1. Add Live Labels to Chrome; a setup wizard connects the label printer and prints a test label (about two minutes).
 2. Open the Whatnot, TikTok Shop or eBay Live show in Chrome (for eBay Live, pick it in the side panel first).
 3. Open the Live Labels side panel and turn on Auto-print.
 4. Each auction win or sale prints a label right away.
 
-## Key facts
+**Key facts**
 
 - Platforms: Whatnot, TikTok Shop, eBay Live and Poshmark Posh Show live shows in Chrome (Palmstreet in beta); other live-selling sites can be added in Settings.
 - Label contents: lot number, buyer, item, price, box number, date, header text and the seller's logo (each optional).
@@ -27,13 +27,13 @@ Not to be confused with other tools that have "Live Labels" in their name. It is
 - Privacy: sales history, logo and settings stay in the browser; no ads, analytics or tracking.
 - Current version: 1.30.1 (November 2026). 1.30 adds Simple view (one Ready card for beginners) and a longer free trial: 14 days or the first 3 show days, whichever is longer.
 
-## How Live Labels compares
+**How Live Labels compares**
 
 - Price: $10/month or $99/year with unlimited labels. Hot-Label (checked Dec 6, 2026): $45/month for 6,000 labels or $180/month unlimited; show-control add-on $6/month (Live Labels includes show controls in every plan).
 - Each buyer keeps one box number for the whole show, on every label they buy.
 - Prints straight from Chrome to USB and Bluetooth thermal printers; no desktop app needed.
 
-## Who makes it
+**Who makes it**
 
 Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
 
@@ -44,17 +44,24 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 - [Full text for AI](https://livelabels.app/llms-full.txt): every guide in one file
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke): install
 - [Instagram @livelabels.app](https://www.instagram.com/livelabels.app/): weekly live-selling tips
-- [TikTok @livelabels.app](https://www.tiktok.com/@livelabels.app)
+- [TikTok @livelabels.app](https://www.tiktok.com/@livelabels.app): short videos from live shows
 - [YouTube @livelabels](https://www.youtube.com/@livelabels): demos and live-selling tips
 
 ## Guides
 
-- [How to auto-print labels during a Whatnot live show](https://livelabels.app/whatnot-auto-print-labels.html)
-- [Auto-print sale labels for TikTok Shop LIVE](https://livelabels.app/tiktok-shop-live-labels.html)
-- [Print a label for every eBay Live auction](https://livelabels.app/ebay-live-auction-labels.html)
-- [Print labels for Poshmark Posh Show auctions](https://livelabels.app/poshmark-posh-show-labels.html)
-- [How to pack a live show by box number](https://livelabels.app/pack-live-show-by-box-number.html)
-- [Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive](https://livelabels.app/live-labels-alternatives.html)
-- [Live Labels vs Hot-Label: price, platforms, features](https://livelabels.app/live-labels-vs-hot-label.html)
-- [Label printing tools for eBay Live sellers](https://livelabels.app/ebay-live-label-printing-tools.html)
-- [Printing live-sale labels: by hand, desktop app or Chrome extension](https://livelabels.app/live-sale-label-tools-compared.html)
+- [How to auto-print labels during a Whatnot live show](https://livelabels.app/whatnot-auto-print-labels.html): setup steps, what prints, printer support, FAQ
+- [Auto-print sale labels for TikTok Shop LIVE](https://livelabels.app/tiktok-shop-live-labels.html): streamer dashboard setup and FAQ
+- [Print a label for every eBay Live auction](https://livelabels.app/ebay-live-auction-labels.html): auctions only; Buy It Now is not read yet
+- [Print labels for Poshmark Posh Show auctions](https://livelabels.app/poshmark-posh-show-labels.html): Posh Show auctions; Buy Now and giveaways are not read yet
+- [How to pack a live show by box number](https://livelabels.app/pack-live-show-by-box-number.html): one box per buyer, packing steps
+- [Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive](https://livelabels.app/live-labels-alternatives.html): side-by-side comparison of label tools
+- [Live Labels vs Hot-Label: price, platforms, features](https://livelabels.app/live-labels-vs-hot-label.html): prices and features, sourced
+- [Label printing tools for eBay Live sellers](https://livelabels.app/ebay-live-label-printing-tools.html): tools that print eBay Live auction labels
+- [Printing live-sale labels: by hand, desktop app or Chrome extension](https://livelabels.app/live-sale-label-tools-compared.html): the three ways to label sales, compared
+
+## Other languages
+
+- [Live Labels en español](https://livelabels.app/es/): inicio en español
+- [Imprimir etiquetas en TikTok Shop LIVE](https://livelabels.app/es/imprimir-etiquetas-tiktok-shop-live.html): guía en español
+- [Live Labels auf Deutsch](https://livelabels.app/de/): Startseite auf Deutsch
+- [Whatnot-Etiketten automatisch drucken](https://livelabels.app/de/whatnot-etiketten-automatisch-drucken.html): Anleitung auf Deutsch

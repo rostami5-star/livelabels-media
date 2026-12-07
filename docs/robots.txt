@@ -1,4 +1,7 @@
 User-agent: *
+# Content signals (contentsignals.org): search and AI answers may use these pages.
+# No ai-train value is set, so no preference about model training is expressed.
+Content-Signal: search=yes, ai-input=yes
 Allow: /
 
 Sitemap: https://livelabels.app/sitemap.xml
