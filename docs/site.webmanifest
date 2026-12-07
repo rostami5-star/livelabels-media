@@ -1,0 +1,20 @@
+{
+ "name": "Live Labels",
+ "short_name": "Live Labels",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "theme_color": "#0b3b3f",
+ "background_color": "#f5f3ee",
+ "display": "browser",
+ "start_url": "/"
+}
