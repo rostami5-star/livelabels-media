@@ -49,6 +49,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [Live Labels troubleshooting: labels not printing and other fixes](https://livelabels.app/troubleshooting.html): missed sales, sideways or blank labels, Bluetooth, print dialog, license keys
 - [How to auto-print labels during a Whatnot live show](https://livelabels.app/whatnot-auto-print-labels.html): setup steps, what prints, printer support, FAQ
 - [Auto-print sale labels for TikTok Shop LIVE](https://livelabels.app/tiktok-shop-live-labels.html): streamer dashboard setup and FAQ
 - [Print a label for every eBay Live auction](https://livelabels.app/ebay-live-auction-labels.html): auctions only; Buy It Now is not read yet
@@ -193,6 +194,7 @@ Chrome Web Store review, November 2026
 
 ## Guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
@@ -206,6 +208,158 @@ Chrome Web Store review, November 2026
 ## Follow for live-selling tips
 
 Packing, printing and show tips every week on Instagram @livelabels.app, TikTok @livelabels.app and YouTube @livelabels.
+
+---
+Source: https://livelabels.app/troubleshooting.html
+
+← Live Labels
+
+# Live Labels troubleshooting: labels not printing and other fixes
+
+By Amir Rostami, a Whatnot and eBay seller and the maker of Live Labels. Updated December 7, 2026.
+
+A sale that doesn't print is usually one of four things: auto-print is off, the show tab needs one reload, the show is open in a different Chrome window, or the sale message wasn't recognized (it is then listed under “Not printed?” with a Print button). Fixes for each, and for printer problems, are below.
+
+Add Live Labels to Chrome – free for 14 days or 3 shows Then $10/month or $99/year, unlimited labels. No card needed to start.
+
+## Quick check before every show
+
+- The header of the side panel says Auto-print ON. If it says OFF, switch it on or press Alt+Shift+L.
+- Your show page is open in the same Chrome window as the Live Labels side panel. In Simple view the Ready card shows a tick next to “Printer connected” and “… show open”.
+- Before your first show, run the 2-minute test : open any live show on your site (someone else's is fine), press Start test and watch sales come in. Nothing prints during the test.
+
+## No label printed when an item sold
+
+### Side panel header says Auto-print OFF
+
+Why: Auto-print is off, so sales are listed but not printed. It can also switch itself off 2 minutes after the last show tab closes, if you turned that option on.
+
+Fix: Switch Auto-print on, or press Alt+Shift+L. Then print any missed sale from Recent sales with Reprint.
+
+### “Reload your … tab so it can be watched”
+
+Why: The show page was open before Live Labels was installed or updated, so it can't be read yet.
+
+Fix: Press Reload tab (or Ctrl+R / ⌘R on the show page) once.
+
+### “… is switched off. Press Turn on and allow access”
+
+Why: eBay Live, Poshmark and other sites need your OK in Chrome before Live Labels can read them.
+
+Fix: Press Turn on and choose Allow. The tab reloads by itself.
+
+### “Open your … live show in this window”
+
+Why: The show is open in another Chrome window, or not open at all.
+
+Fix: Open the show in the window where the side panel is open. Streaming from your phone is fine; the computer only needs the show page open.
+
+### A line under “Not printed? Messages that looked like a sale”
+
+Why: A message looked like a sale but didn't match a sale rule, so Live Labels didn't print it blind.
+
+Fix: Press Print on that line, or use Print a label by hand. Please send the message to support so it can be recognized next time.
+
+### “This show page is in …” (language warning)
+
+Why: Live Labels reads sale messages in English, Spanish, German, French, Italian, Portuguese and Dutch. Other languages may not print.
+
+Fix: Switch the show page to one of those languages, then run the 2-minute test.
+
+### “Not printed: it would have come out more than 2 minutes after the sale”
+
+Why: The label was held up (for example the printer was off), and a label that late would land on the wrong item.
+
+Fix: Press Reprint on that sale if you still need it.
+
+### “Your free trial has ended”
+
+Why: After the trial, labels stop printing until you subscribe. Sales are still recorded.
+
+Fix: Subscribe from Your plan in the side panel, then reprint what you need.
+
+Not read yet: on eBay Live, Buy It Now sales are not read (auctions are). On Poshmark, Buy Now sales and giveaways are not read (auctions are). Print those with Print a label by hand.
+
+## A sale shows twice, or a repeat win isn't printed
+
+On TikTok Shop, when the same buyer seems to win again at the same price, Live Labels can't tell a second win from the same message shown again. It lists that line under “Not printed?” marked ↻ with a Print button instead of printing it. Press Print if it really was a second win.
+
+## Labels come out sideways or upside down
+
+Open the Label & logo tab and press Find orientation. It prints labels numbered 1 to 4, each turned a different way. Click the number that reads the right way up, and every label prints that way from then on.
+
+## Cut off, tiny, or spread over two labels
+
+- Printing straight to the printer (USB or Bluetooth): check the label size. Width is across the printer, height is along the strip. Measure one label without the gap between labels.
+- Printing through Chrome's print dialog: under Destination pick your label printer, then under More settings set Paper size to your label size, Margins to None and Scale to Default, and untick Headers and footers. If your size isn't listed, add it in the printer's Printing preferences in Windows.
+
+## An extra blank label comes out
+
+Run the printer setup wizard again and choose “An extra blank label comes out”. The wizard tries the printer's tear-off settings one at a time. If that doesn't fix it, calibrate the printer for the roll: with labels loaded, hold or double-press its feed button (see its manual) until it feeds a few labels and stops, then print the test labels again.
+
+## It printed lines of code, or nothing at all
+
+The printer expects a different printer language. In the setup wizard choose “It printed lines of code or text, or nothing at all”: it switches to the next printer language and prints the test again. When every language has been tried, choose “Chrome's print dialog” instead, which prints through the printer's own driver.
+
+## Bluetooth printer won't connect
+
+- Keep the Live Labels side panel open during the show: it holds the Bluetooth connection to your printer. If the connection drops, press Reconnect printer.
+- If the printer is paired in your computer's Bluetooth settings rather than in Chrome, choose “Bluetooth printer paired in your computer's Bluetooth settings? Choose it here” in the setup wizard.
+- “The printer did not respond within a minute” means it is off, asleep or out of range. Turn it on and reprint.
+
+## A print window pops up for every label
+
+That happens when labels go through Chrome's print dialog. To print with no window and no click:
+
+- Connect the label printer by USB or Bluetooth in the setup wizard (Direct printing, recommended).
+- Or install QZ Tray, a free helper program, and choose it in the wizard. Choose “Allow” the first time it asks.
+- Or start Chrome with --kiosk-printing : Chrome then prints to the last printer you picked without showing the dialog.
+
+## License key messages
+
+- “That license key wasn't found”: copy it again from your Polar account. The key is in your Polar account, not in the receipt email; the “get my license key” link under Your plan opens it.
+- “Couldn't reach the license server”: check your internet connection and try again.
+- “That license key is for a different product”: the key belongs to another product; use the Live Labels key from your Polar account.
+
+## Still stuck?
+
+Email info@element7947.com. Include which site you sell on, your printer, and any line under “Not printed?” (copy the text). Amir, who makes Live Labels and sells on Whatnot and eBay himself, answers support emails.
+
+## Frequently asked questions
+
+### Why did Live Labels stop printing in the middle of my show?
+
+Check the side panel header first: if it says Auto-print OFF, switch it on (Alt+Shift+L). Then look under “Not printed?” for sales that weren't recognized, and press Print on each. If the free trial has ended, labels stop until you subscribe, but sales are still recorded.
+
+### How do I reprint a label?
+
+Every sale is listed under Recent sales in the side panel with a Reprint button. Alt+Shift+R reprints the last label.
+
+### Can I print a label for a sale Live Labels missed?
+
+Yes. Press Print on the line under “Not printed?”, or use Print a label by hand and type the buyer, item and price.
+
+### Does Live Labels work if I stream from my phone?
+
+Yes. Stream from your phone and keep the show page open in Chrome on a computer, in the same window as the Live Labels side panel.
+
+### Why are my labels sideways?
+
+Press Find orientation on the Label & logo tab. It prints labels 1 to 4 turned different ways; click the one that reads right.
+
+### Is Live Labels made by Whatnot, TikTok, eBay or Poshmark?
+
+No. Live Labels is an independent tool and is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark.
+
+## More guides
+
+- How to auto-print labels during a Whatnot live show
+- Auto-print sale labels for TikTok Shop LIVE
+- Print a label for every eBay Live auction
+- Print labels for Poshmark Posh Show auctions
+- How to pack a live show by box number
+- Live Labels home: features, printers and pricing
+Last updated December 7, 2026. Live Labels is an independent Chrome extension by Element 79/47, LLC and is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark. Printer brand names belong to their owners and are used only to describe compatibility. Terms · Privacy · Refunds
 
 ---
 Source: https://livelabels.app/whatnot-auto-print-labels.html
@@ -270,6 +424,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
 - Print labels for Poshmark Posh Show auctions
@@ -336,6 +491,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Print a label for every eBay Live auction
 - Print labels for Poshmark Posh Show auctions
@@ -395,6 +551,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
 - Print labels for Poshmark Posh Show auctions
@@ -450,6 +607,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
@@ -502,6 +660,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
@@ -578,6 +737,7 @@ One-on-one: Live Labels vs Hot-Label · Selling on eBay Live: eBay Live label pr
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - Printing live-sale labels: by hand, desktop app or Chrome extension
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
@@ -651,6 +811,7 @@ Try Live Labels free
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
 - Live Labels vs Hot-Label
 - Label printing tools for eBay Live sellers
@@ -720,6 +881,7 @@ Try Live Labels free
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
 - Live Labels vs Hot-Label
 - Label printing tools for eBay Live sellers
@@ -778,6 +940,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
