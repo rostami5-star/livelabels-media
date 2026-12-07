@@ -49,6 +49,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [Label printers for live selling: which ones work and how to connect them](https://livelabels.app/label-printers-for-live-selling.html): printers with built-in settings, label sizes, USB vs Bluetooth, setup
 - [Live Labels troubleshooting: labels not printing and other fixes](https://livelabels.app/troubleshooting.html): missed sales, sideways or blank labels, Bluetooth, print dialog, license keys
 - [How to auto-print labels during a Whatnot live show](https://livelabels.app/whatnot-auto-print-labels.html): setup steps, what prints, printer support, FAQ
 - [Auto-print sale labels for TikTok Shop LIVE](https://livelabels.app/tiktok-shop-live-labels.html): streamer dashboard setup and FAQ
@@ -194,6 +195,7 @@ Chrome Web Store review, November 2026
 
 ## Guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
@@ -208,6 +210,108 @@ Chrome Web Store review, November 2026
 ## Follow for live-selling tips
 
 Packing, printing and show tips every week on Instagram @livelabels.app, TikTok @livelabels.app and YouTube @livelabels.
+
+---
+Source: https://livelabels.app/label-printers-for-live-selling.html
+
+← Live Labels
+
+# Label printers for live selling: which ones work and how to connect them
+
+By Amir Rostami, a Whatnot and eBay seller and the maker of Live Labels. Updated December 7, 2026.
+
+Almost any thermal label printer works for live-sale labels, including the 4-inch shipping printers many sellers already own. Live Labels prints to USB and Bluetooth label printers straight from Chrome, and to any printer installed on your computer through Chrome's print dialog. Its setup wizard has built-in settings for the printers below.
+
+Add Live Labels to Chrome – free for 14 days or 3 shows Then $10/month or $99/year, unlimited labels. No card needed to start.
+
+## What to look for in a printer for live-sale labels
+
+- Thermal, not inkjet. Thermal label printers need no ink and print one label at a time from a roll, which suits a label per sale. An inkjet or laser printer also works through Chrome's print dialog.
+- A label size you can stick on small items. Common sale-label sizes are 2″ × 1″ and 2.25″ × 1.25″. Live Labels prints any size from 2″ × 1″ up to 4″ × 6″, or a custom size.
+- How it connects. USB and Bluetooth printers can print straight from Chrome with no extra software. Any printer installed on your computer works through Chrome's print dialog.
+- One printer or two. Shipping labels from Whatnot, TikTok Shop, eBay and Poshmark are 4″ × 6″. Some sellers keep a small printer for sale labels beside a 4″ shipping printer; others swap rolls on one 4″ printer. Check your printer's manual for the narrowest roll it takes.
+
+## Printers with built-in settings in Live Labels
+
+The setup wizard picks these settings from the printer's name, then prints test labels so you can confirm. If a printer prints lines of code instead of a label, the wizard switches to the next printer language and tries again.
+
+| Printer (as named in the setup wizard) | How Live Labels prints to it first | Notes |
+| KNAON (Y41 and others) | TSPL | Default label size 2″ × 1″ |
+| JADENS | TSPL |  |
+| Nelko (PL70e and other 4″ models) | TSPL |  |
+| Rongta | TSPL |  |
+| Phomemo (PM-241, D520 and other 4″ models) | TSPL | Then ESC/POS, then the printer's driver |
+| Phomemo M110 / M220 and other mini label makers | Driver | Install the maker's computer driver; prints through Chrome's print dialog |
+| MUNBYN | TSPL |  |
+| POLONO | TSPL |  |
+| Arkscan (2054A) | TSPL |  |
+| iDPRT | TSPL |  |
+| Itari, Vretti, OFFNOVA, MFLABEL, BESTEASY | TSPL |  |
+| Xprinter, BEEPRT, Gainscha, HPRT, TSC | TSPL |  |
+| Rollo | Driver | Then TSPL, then EPL |
+| Zebra ZD, GK, GX, GC, ZP | ZPL |  |
+| Zebra LP / TLP 2844 (older) | EPL |  |
+| DYMO LabelWriter | Driver |  |
+| Brother QL | Driver | Default label size 62 × 29 mm |
+| Receipt-style label printers | ESC/POS | Then TSPL, then the printer's driver |
+| Any other thermal label printer | TSPL | The wizard tries the other languages if needed |
+| Inkjet, laser or anything else | Driver | Prints through Chrome's print dialog |
+Printer languages: TSPL, EPL, ZPL and ESC/POS are commands the printer understands directly, so the label prints at exactly the size you set. “Printer's driver” means the label is sent as an image through the printer's own driver.
+
+## Ways to connect
+
+| Connection | Extra software | Print window per label |
+| USB, direct from Chrome (recommended) | None | No |
+| Bluetooth, direct from Chrome | None; keep the side panel open, it holds the connection | No |
+| Chrome's print dialog (any installed printer) | The printer's driver | Yes, unless Chrome is started with --kiosk-printing |
+| QZ Tray | QZ Tray, a free helper program | No |
+| PrintNode | PrintNode, a paid service | No |
+On Windows: when the printer's own driver is installed, it can hold the USB connection, and Live Labels then says Chrome can't use the printer directly. Use Chrome's print dialog or QZ Tray for that printer instead.
+
+## Set up your printer in about two minutes
+
+- Open the Live Labels side panel and start the printer setup wizard.
+- Choose how the printer is connected: USB cable, Bluetooth, or Chrome's print dialog.
+- Pick your printer and label size.
+- Print the test labels and click the one that reads the right way up. If neither does, tell the wizard what went wrong (sideways, blank label, cut off, or code instead of a label) and it adjusts.
+Test prints are always free. If something goes wrong later, see Live Labels troubleshooting.
+
+## Frequently asked questions
+
+### Can I use my 4x6 shipping label printer for sale labels?
+
+Yes. Live Labels prints any size from 2″ × 1″ up to 4″ × 6″ to USB and Bluetooth thermal printers and to any printer installed on your computer. Load a roll in the size you want and pick that size in the setup wizard.
+
+### Do I need to install QZ Tray or any other software?
+
+No. USB and Bluetooth label printers print straight from Chrome with no extra software. QZ Tray and PrintNode are optional ways to print without a dialog to printers Chrome can't reach directly.
+
+### My printer isn't on the list. Will it work?
+
+Probably. Choose “Other thermal label printer” in the wizard: it starts with TSPL and tries EPL, ZPL, ESC/POS and the printer's driver until a test label prints. Any printer installed on your computer also works through Chrome's print dialog.
+
+### Why does my printer print lines of code?
+
+It expects a different printer language. In the setup wizard choose “It printed lines of code or text, or nothing at all” and it switches to the next language.
+
+### Which label size is best for live-sale labels?
+
+Most sellers use small labels such as 2″ × 1″ or 2.25″ × 1.25″, which fit on card sleeves and small bags. Use 4″ × 6″ stock if that is the only roll your printer has.
+
+### Is Live Labels affiliated with these printer brands?
+
+No. Printer brand names belong to their owners and are used only to describe compatibility. Live Labels is also not affiliated with Whatnot, TikTok, eBay or Poshmark.
+
+## More guides
+
+- Live Labels troubleshooting: labels not printing and other fixes
+- How to auto-print labels during a Whatnot live show
+- Auto-print sale labels for TikTok Shop LIVE
+- Print a label for every eBay Live auction
+- Print labels for Poshmark Posh Show auctions
+- How to pack a live show by box number
+- Live Labels home: features, printers and pricing
+Last updated December 7, 2026. Live Labels is an independent Chrome extension by Element 79/47, LLC and is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark. Printer brand names belong to their owners and are used only to describe compatibility. Terms · Privacy · Refunds
 
 ---
 Source: https://livelabels.app/troubleshooting.html
@@ -424,6 +528,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
@@ -491,6 +596,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Print a label for every eBay Live auction
@@ -551,6 +657,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
@@ -607,6 +714,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
@@ -660,6 +768,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
@@ -737,6 +846,7 @@ One-on-one: Live Labels vs Hot-Label · Selling on eBay Live: eBay Live label pr
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Printing live-sale labels: by hand, desktop app or Chrome extension
 - How to auto-print labels during a Whatnot live show
@@ -811,6 +921,7 @@ Try Live Labels free
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
 - Live Labels vs Hot-Label
@@ -881,6 +992,7 @@ Try Live Labels free
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
 - Live Labels vs Hot-Label
@@ -940,6 +1052,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE

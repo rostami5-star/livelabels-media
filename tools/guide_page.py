@@ -49,6 +49,7 @@ def build(slug, title, h1, description, og_title, answer, body_html, faq, date_i
 <meta property="og:type" content="article"><meta property="og:title" content="{esc(og_title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:image" content="{SITE}img/marquee.png"><meta property="og:url" content="{url}">
 <script type="application/ld+json">{ld}</script>
 {_css()}
+<style>code {{ overflow-wrap: anywhere; }}</style>
 </head><body><main style="max-width:780px;margin:0 auto;padding:24px 20px 60px">
 <p><a href="./">← Live Labels</a></p>
 <h1>{html.escape(h1, quote=False)}</h1>
