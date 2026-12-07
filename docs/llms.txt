@@ -49,6 +49,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [Live Labels troubleshooting: labels not printing and other fixes](https://livelabels.app/troubleshooting.html): missed sales, sideways or blank labels, Bluetooth, print dialog, license keys
 - [How to auto-print labels during a Whatnot live show](https://livelabels.app/whatnot-auto-print-labels.html): setup steps, what prints, printer support, FAQ
 - [Auto-print sale labels for TikTok Shop LIVE](https://livelabels.app/tiktok-shop-live-labels.html): streamer dashboard setup and FAQ
 - [Print a label for every eBay Live auction](https://livelabels.app/ebay-live-auction-labels.html): auctions only; Buy It Now is not read yet
