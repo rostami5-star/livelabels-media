@@ -27,6 +27,12 @@ Not to be confused with other tools that have "Live Labels" in their name. This 
 - Privacy: sales history, logo and settings stay in the browser; no ads, analytics or tracking.
 - Current version: 1.30.1 (November 2026). 1.30 adds Simple view (one Ready card for beginners) and a longer free trial: 14 days or the first 3 show days, whichever is longer.
 
+## How Live Labels compares
+
+- Price: $10/month or $99/year with unlimited labels. Hot-Label (checked Dec 6, 2026): $45/month for 6,000 labels or $180/month unlimited; show-control add-on $6/month (Live Labels includes show controls in every plan).
+- Each buyer keeps one box number for the whole show, on every label they buy.
+- Prints straight from Chrome to USB and Bluetooth thermal printers; no desktop app needed.
+
 ## Who makes it
 
 Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
@@ -48,4 +54,6 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 - [Print labels for Poshmark Posh Show auctions](https://livelabels.app/poshmark-posh-show-labels.html)
 - [How to pack a live show by box number](https://livelabels.app/pack-live-show-by-box-number.html)
 - [Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive](https://livelabels.app/live-labels-alternatives.html)
+- [Live Labels vs Hot-Label: price, platforms, features](https://livelabels.app/live-labels-vs-hot-label.html)
+- [Label printing tools for eBay Live sellers](https://livelabels.app/ebay-live-label-printing-tools.html)
 - [Printing live-sale labels: by hand, desktop app or Chrome extension](https://livelabels.app/live-sale-label-tools-compared.html)
