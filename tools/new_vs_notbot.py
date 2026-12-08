@@ -38,7 +38,7 @@ body = '<h2>Side by side</h2>\n' + table + f'''
 
 <h2>Which one fits you</h2>
 <ul>
-<li><strong>Live Labels</strong> if you want the lowest price with unlimited labels, nothing to download or sign up for, a trial without a card, your logo and a box number on every label, or you sell from a Chromebook or a Linux computer.</li>
+<li><strong>Live Labels</strong> if you want a lower price with unlimited labels, nothing to download or sign up for, a trial without a card, your logo and a box number on every label, or you sell from a Chromebook or a Linux computer.</li>
 <li><strong>NotBot</strong> if you sell on District, need Buy It Now labels on eBay Live or Poshmark, run Whatnot card breaks and want spot labels, or want show reports and a desktop app with its own browser.</li>
 </ul>
 

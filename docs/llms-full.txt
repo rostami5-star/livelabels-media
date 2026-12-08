@@ -250,7 +250,7 @@ NotBot facts are from NotBot's own website and help docs, checked December 7, 20
 
 ## Which one fits you
 
-- Live Labels if you want the lowest price with unlimited labels, nothing to download or sign up for, a trial without a card, your logo and a box number on every label, or you sell from a Chromebook or a Linux computer.
+- Live Labels if you want a lower price with unlimited labels, nothing to download or sign up for, a trial without a card, your logo and a box number on every label, or you sell from a Chromebook or a Linux computer.
 - NotBot if you sell on District, need Buy It Now labels on eBay Live or Poshmark, run Whatnot card breaks and want spot labels, or want show reports and a desktop app with its own browser.
 
 ## What it costs over a year
@@ -325,6 +325,7 @@ Add Live Labels to Chrome – free for 14 days or 3 shows Then $10/month or $99/
 
 ## What to look for in a printer for live-sale labels
 
+- Not a phone-only printer. Mini label makers that only print from a phone app (for example Phomemo D30 or NIIMBOT) can’t be used from a computer, so they won’t work with any Chrome extension.
 - Thermal, not inkjet. Thermal label printers need no ink and print one label at a time from a roll, which suits a label per sale. An inkjet or laser printer also works through Chrome's print dialog.
 - A label size you can stick on small items. Common sale-label sizes are 2″ × 1″ and 2.25″ × 1.25″. Live Labels prints any size from 2″ × 1″ up to 4″ × 6″, or a custom size.
 - How it connects. USB and Bluetooth printers can print straight from Chrome with no extra software. Any printer installed on your computer works through Chrome's print dialog.
@@ -994,7 +995,7 @@ A seller who prints 2,000 labels a month pays $99 a year with Live Labels (yearl
 
 ## Which one fits you
 
-- You want the lowest price with unlimited labels: Live Labels, $10/month or $99/year.
+- You want a lower price with unlimited labels: Live Labels, $10/month or $99/year.
 - You pack by buyer after the show: Live Labels gives each buyer one box number that repeats on every label they buy.
 - You want inventory counting, profit recaps and phone support in the same tool: Hot-Label includes them in its paid plans.
 - You sell Buy It Now on eBay Live or Poshmark: Live Labels reads auctions only on those two today; check Hot-Label for Buy It Now support there.
@@ -1081,9 +1082,9 @@ Yes. Live Labels, a Chrome extension, prints a label each time an auction ends i
 
 Not yet. On eBay Live, Live Labels reads auctions only.
 
-### What is the cheapest eBay Live label printing tool?
+### How much does eBay Live label printing cost?
 
-Among tools with published prices, Live Labels is the lowest at $10/month or $99/year with unlimited labels, after a free trial of 14 days or your first 3 show days.
+Live Labels costs $10/month or $99/year with unlimited labels, after a free trial of 14 days or your first 3 show days.
 
 ### Can one tool print labels for both Whatnot and eBay Live?
 
