@@ -49,6 +49,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [Whatnot sorting labels vs shipping labels: what each one does](https://livelabels.app/whatnot-sorting-labels-vs-shipping-labels.html): sorting vs shipping labels vs packing slips, and using both, with Whatnot sources
 - [Live Labels vs NotBot: price and features](https://livelabels.app/live-labels-vs-notbot.html): Chrome extension vs desktop app, prices, trials and platforms, sourced
 - [Label printers for live selling: which ones work and how to connect them](https://livelabels.app/label-printers-for-live-selling.html): printers with built-in settings, label sizes, USB vs Bluetooth, setup
 - [Live Labels troubleshooting: labels not printing and other fixes](https://livelabels.app/troubleshooting.html): missed sales, sideways or blank labels, Bluetooth, print dialog, license keys
@@ -196,6 +197,7 @@ Chrome Web Store review, November 2026
 
 ## Guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -212,6 +214,93 @@ Chrome Web Store review, November 2026
 ## Follow for live-selling tips
 
 Packing, printing and show tips every week on Instagram @livelabels.app, TikTok @livelabels.app and YouTube @livelabels.
+
+---
+Source: https://livelabels.app/whatnot-sorting-labels-vs-shipping-labels.html
+
+← Live Labels
+
+# Whatnot sorting labels vs shipping labels: what each one does
+
+By Amir Rostami, a Whatnot and eBay seller and the maker of Live Labels. Updated December 8, 2026.
+
+A sorting label goes on each item the moment it sells, so you know which buyer it belongs to. A shipping label goes on the package after the show and carries the postage. On Whatnot, the shipping label comes from Whatnot's Seller Hub; the sorting label comes from you, by hand or with a tool such as Live Labels.
+
+Add Live Labels to Chrome – free for 14 days or 3 shows Then $10/month or $99/year, unlimited labels. No card needed to start.
+
+## What a sorting label is
+
+A sorting label is a small sticker you put on an item, bag or card sleeve as soon as it sells, during the show. It tells you, after the show, whose item it is. It has no postage and no carrier barcode, so it never goes on the outside of a package as a shipping label.
+
+Live Labels prints one automatically for every sale with the lot number, the buyer's username, the item, the price, the buyer's box number and your logo. Common sizes are 2″ × 1″ and 2.25″ × 1.25″. The box number is the useful part: every item one buyer wins gets the same box number, so their items end up together.
+
+## What a Whatnot shipping label is
+
+Whatnot asks you to generate a Whatnot shipping label in Seller Hub after a sale, before you ship. Labels come as PDFs in two sizes: 8.5 × 11 inches for standard printers and 4 × 6 inches for thermal printers ( Whatnot help ). You can make them one at a time from the Shipments page, or in bulk with Generate Labels and Export Shipping / Label Slips.
+
+Orders from the same buyer may bundle automatically, and you can bundle or unbundle items yourself. Whatnot says to attach the label flat with the barcode fully visible ( Whatnot help ).
+
+## Side by side
+
+|  | Sorting label | Whatnot shipping label |
+| When | The moment an item sells, during the show | After the sale, before you ship |
+| Goes on | The item, bag or sleeve | The outside of the package |
+| Made by | You, by hand or with a tool like Live Labels | Whatnot, in Seller Hub |
+| Shows | Lot, buyer, item, price, box number, your logo | Address, postage and carrier barcode |
+| Size | Usually 2″ × 1″ or 2.25″ × 1.25″ | 4 × 6 in (thermal) or 8.5 × 11 in |
+| Pays postage | No | Yes |
+
+## Where packing slips fit
+
+A packing slip is a third piece of paper. Whatnot calls it optional: it lists the items in an order and helps you check what goes in each package. You can export packing slips, shipping labels or both from the bulk export ( Whatnot help ). Sorting labels do the same job earlier, on the items themselves, so there's less to match up at the packing table.
+
+## Using both in one show
+
+- During the show: put a sorting label on each item as it sells and drop it in the buyer's numbered box or bin.
+- After the show: generate the shipping labels in Whatnot's Seller Hub, in bulk if you have many orders.
+- Pack by box: each box already holds one buyer's items. Check the bundle against the packing slip if you printed one.
+- Label the package: attach the shipping label flat on the outside, barcode fully visible.
+Live Labels can also print the shipping labels for you: turn on Also auto-print downloaded shipping-label PDFs and each shipping-label PDF you download from Whatnot prints as soon as the download finishes. It prints the PDF Whatnot gives you; it doesn't create postage.
+
+## Sources
+
+- Whatnot help: Generate and print shipping labels
+- Whatnot help: Pack and ship your order
+
+## Frequently asked questions
+
+### Do I need sorting labels if Whatnot gives me shipping labels?
+
+Not strictly, but they save time. Shipping labels only exist after the sale, so during a busy show a sorting label is how you keep track of which item belongs to which buyer until you pack.
+
+### Can Live Labels print my Whatnot shipping label?
+
+It can print the shipping-label PDF you download from Whatnot, automatically when the download finishes, if you turn that option on. It doesn't create shipping labels or postage; those come from Whatnot.
+
+### Can one printer print both?
+
+Yes, if it takes both roll sizes. A 4-inch thermal printer prints 4 × 6 shipping labels, and Live Labels prints sorting labels from 2″ × 1″ up to 4″ × 6″. Many sellers keep a small printer for sorting labels and a 4-inch one for shipping, so they don't swap rolls.
+
+### What size should a sorting label be?
+
+Small enough to stick on the smallest item you sell. 2″ × 1″ and 2.25″ × 1.25″ are common because they fit on card sleeves and small bags.
+
+### Does Whatnot combine a buyer's orders into one shipping label?
+
+Whatnot says orders from the same buyer may bundle automatically, and that you can bundle and unbundle items yourself in Seller Hub.
+
+### Is Live Labels made by Whatnot?
+
+No. Live Labels is an independent Chrome extension and is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark.
+
+## More guides
+
+- How to pack a live show by box number
+- How to auto-print labels during a Whatnot live show
+- Label printers for live selling
+- Live Labels troubleshooting
+- Live Labels home: features, printers and pricing
+Last updated December 8, 2026. Live Labels is an independent Chrome extension by Element 79/47, LLC and is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark. Printer brand names belong to their owners and are used only to describe compatibility. Terms · Privacy · Refunds
 
 ---
 Source: https://livelabels.app/live-labels-vs-notbot.html
@@ -302,6 +391,7 @@ No. Live Labels is made by Element 79/47, LLC. NotBot is made by MellowState. Li
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
 - Live Labels vs Hot-Label
 - Label printers for live selling
@@ -404,6 +494,7 @@ No. Printer brand names belong to their owners and are used only to describe com
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
@@ -558,6 +649,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
@@ -630,6 +722,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -699,6 +792,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -761,6 +855,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -819,6 +914,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -874,6 +970,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -953,6 +1050,7 @@ One-on-one: Live Labels vs Hot-Label · Selling on eBay Live: eBay Live label pr
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -1029,6 +1127,7 @@ Try Live Labels free
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -1101,6 +1200,7 @@ Try Live Labels free
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
@@ -1162,6 +1262,7 @@ Free for 14 days or your first 3 show days, whichever is longer, with every feat
 
 ## More guides
 
+- Whatnot sorting labels vs shipping labels: what each one does
 - Live Labels vs NotBot: price and features
 - Label printers for live selling: which ones work and how to connect them
 - Live Labels troubleshooting: labels not printing and other fixes
