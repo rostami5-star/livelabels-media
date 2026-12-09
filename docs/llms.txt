@@ -49,6 +49,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [Best label printers for Whatnot sellers (2026)](https://livelabels.app/best-label-printers-for-whatnot.html): Which label printers have built-in settings in Live Labels, which phone-only mini printers can't print from a computer, and one printer vs two for Whatnot sorting and shipping labels.
 - [Whatnot sorting labels vs shipping labels: what each one does](https://livelabels.app/whatnot-sorting-labels-vs-shipping-labels.html): sorting vs shipping labels vs packing slips, and using both, with Whatnot sources
 - [Live Labels vs NotBot: price and features](https://livelabels.app/live-labels-vs-notbot.html): Chrome extension vs desktop app, prices, trials and platforms, sourced
 - [Label printers for live selling: which ones work and how to connect them](https://livelabels.app/label-printers-for-live-selling.html): printers with built-in settings, label sizes, USB vs Bluetooth, setup
