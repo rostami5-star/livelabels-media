@@ -49,6 +49,9 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [Live Labels vs LiveLabel Pro: not the same extension](https://livelabels.app/live-labels-vs-livelabel-pro.html): two different extensions with similar names, makers, platforms and price
+- [Live Labels vs Printly: price and features](https://livelabels.app/live-labels-vs-printly.html): Chrome-only printing vs desktop print agent, prices, trials, sourced
+- [Live Labels vs WhatLabels: price and features](https://livelabels.app/live-labels-vs-whatlabels.html): unlimited labels vs label-capped plans, QZ Tray, trials and platforms, sourced
 - [Best label printers for Whatnot sellers (2026)](https://livelabels.app/best-label-printers-for-whatnot.html): Which label printers have built-in settings in Live Labels, which phone-only mini printers can't print from a computer, and one printer vs two for Whatnot sorting and shipping labels.
 - [Whatnot sorting labels vs shipping labels: what each one does](https://livelabels.app/whatnot-sorting-labels-vs-shipping-labels.html): sorting vs shipping labels vs packing slips, and using both, with Whatnot sources
 - [Live Labels vs NotBot: price and features](https://livelabels.app/live-labels-vs-notbot.html): Chrome extension vs desktop app, prices, trials and platforms, sourced
