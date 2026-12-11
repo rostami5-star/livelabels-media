@@ -641,8 +641,8 @@
       ];
       const fd = await ask({
         title: 'Before you go',
-        body: `<p>What's the main reason? It helps us make Live Labels better.</p>
-          <div class="radio-list">${reasons.map(([v, t], i) => `<label><input type="radio" name="reason" value="${v}" ${i ? '' : 'required'}>${esc(t)}</label>`).join('')}</div>
+        body: `<p>What's the main reason? It's optional, and it helps us make Live Labels better.</p>
+          <div class="radio-list">${reasons.map(([v, t], i) => `<label><input type="radio" name="reason" value="${v}">${esc(t)}</label>`).join('')}</div>
           <label for="c-comment" style="margin-top:4px">Anything else? <span class="muted" style="font-weight:400">(optional)</span></label>
           <textarea id="c-comment" name="comment" maxlength="1000"></textarea>`,
         confirm: 'Continue',
