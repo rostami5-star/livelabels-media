@@ -2,7 +2,7 @@
 window.LL_ACCOUNT = {
   // The account sign-in Worker (btc-arb: live-label-printer/server/account-worker.js).
   // Empty = not deployed yet: the page sends customers to Polar's portal instead.
-  api: '',
+  api: 'https://live-labels-account.rostami5.workers.dev',
   polarApi: 'https://api.polar.sh',
   orgId: '04fd2898-9fc5-461d-baac-1b0e2321b375',
   portalUrl: 'https://polar.sh/element7947/portal',
