@@ -7,6 +7,12 @@
 // the session, in this browser's localStorage.
 (() => {
   'use strict';
+  // Never run inside another site's frame (clickjacking): GitHub Pages can't
+  // send frame-ancestors, and nothing on this page works without this script.
+  if (window.top !== window.self) {
+    document.body.textContent = 'Open your Live Labels account at https://livelabels.app/account/';
+    return;
+  }
   const C = window.LL_ACCOUNT || {};
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
