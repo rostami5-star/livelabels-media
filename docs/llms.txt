@@ -24,7 +24,7 @@ Not to be confused with other tools that have "Live Labels" in their name. It is
 - eBay Live auctions (from 1.29.7): off by default; pick eBay Live in the side panel when asked where you sell (or switch it on in Settings), allow access to ebay.com, then open the show's own page on ebay.com in Chrome. Each auction that ends prints a label with the winner, the item and the winning bid. Buy It Now sales are not read yet.
 - Poshmark Posh Show auctions (from 1.29.10): off by default; pick Poshmark in the side panel when asked where you sell (or switch it on in Settings), allow access to poshmark.com, then open the show on poshmark.com. Each auction that ends prints a label with the winner, the item and the winning bid. Buy Now sales and giveaways are not read yet.
 - Sites in beta: Palmstreet.
-- Privacy: sales history, logo and settings stay in the browser; no ads, analytics or tracking.
+- Privacy: sales history, logo and settings stay in the browser; no ads or cross-site tracking; from 1.31.0 five anonymous one-time setup counts (no sales data), which can be turned off.
 - Current version: 1.30.3 (December 8, 2026). 1.30 added Simple view (one Ready card for beginners) and a longer free trial: 14 days or the first 3 show days, whichever is longer.
 
 **How Live Labels compares**
