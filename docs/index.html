@@ -113,7 +113,7 @@
 @font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/inter-latin-var.woff2) format("woff2"); }
 @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/space-grotesk-latin-500.woff2) format("woff2"); }
 @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/space-grotesk-latin-700.woff2) format("woff2"); }
-:root { --bg: #f5fbfa; --card: #fff; --tint: #eaf6f4; --text: #0b2f33; --muted: #4f6b6e; --teal: #0f6e73; --teal-d: #0b5559; --mint: #6fe3c1; --fuchsia: #e0218a; --line: #d6e9e7; --ink: #071c1f; --ink2: #0d2a2e; --ink-line: #1d4448; --ink-text: #e8f6f4; --ink-muted: #9dbcbc; color-scheme: light dark; }
+:root { --bg: #f5fbfa; --card: #fff; --tint: #eaf6f4; --text: #0b2f33; --muted: #4f6b6e; --teal: #0f6e73; --teal-d: #0b5559; --mint: #6fe3c1; --fuchsia: #e0218a; --line: #d6e9e7; --ink: #071c1f; --ink2: #0d2a2e; --ink-line: #1d4448; --ink-text: #e8f6f4; --ink-muted: #9dbcbc; --kraft: #c89b62; --kraft-d: #a97c46; color-scheme: light dark; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #071c1f; --card: #0d2a2e; --tint: #0a2326; --text: #e8f6f4; --muted: #9dbcbc; --line: #1d4448; --teal: #5fd4c4; --teal-d: #6fe3c1; } }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; }
@@ -145,18 +145,56 @@ header.site { position: sticky; top: 0; z-index: 20; background: color-mix(in sr
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 20px; }
 .brand img { border-radius: 8px; }
 .nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; }
-.nav a { color: var(--text); text-decoration: none; padding: 8px 0; }
+.nav a { color: var(--text); text-decoration: none; padding: 8px 0; white-space: nowrap; }
+.nav .nav-login { display: none; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; border-radius: 6px; }
 .nav a:hover { color: var(--teal); }
 .actions { display: flex; align-items: center; gap: 10px; margin-left: auto; }
 .langs { font-size: 14px; color: var(--muted); }
 .langs a { color: var(--muted); text-decoration: none; }
-@media (max-width: 900px) { .nav { order: 3; width: 100%; overflow-x: auto; flex-wrap: nowrap; } .langs { display: none; } }
+@media (max-width: 900px) { .nav { order: 3; width: 100%; overflow-x: auto; flex-wrap: nowrap; gap: 18px; font-size: 14px; scrollbar-width: none; } .nav::-webkit-scrollbar { display: none; } .nav a { padding: 4px 0; } .langs { display: none; } .bar { padding-top: 10px; padding-bottom: 6px; gap: 6px 16px; } }
+@media (max-width: 600px) { .actions .btn-ghost { display: none; } .nav .nav-login { display: inline; } .brand { font-size: 18px; } .brand img { width: 30px; height: 30px; } .actions .btn { min-height: 40px; padding: 8px 14px; } }
 .hero { background: var(--ink); color: var(--ink-text); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 48px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
-@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 48px; } }
-.eyebrow { margin: 0 0 14px; color: var(--mint); font-weight: 600; font-size: 13px; letter-spacing: 0.09em; text-transform: uppercase; }
-.hero h1 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; margin: 0 0 18px; }
-.hero .lead { font-size: 18px; color: var(--ink-muted); margin: 0 0 24px; }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; padding-top: 32px; padding-bottom: 48px; } .hero .lead { font-size: 17px; } }
+/* The h1 keeps the keyword wording the SEO work relies on; the big slogan above it is display text */
+.hero .slogan { font: 700 clamp(32px, 5vw, 58px)/1.04 "Space Grotesk", Inter, sans-serif; letter-spacing: -0.025em; margin: 0 0 16px; max-width: 13ch; color: var(--ink-text); }
+.hero h1.platforms { margin: 0 0 18px; color: var(--mint); font: 600 17px/1.45 Inter, sans-serif; letter-spacing: 0; }
+.hero .lead { font-size: 18px; color: var(--ink-muted); margin: 0 0 26px; max-width: 34em; }
+/* The printed label: the one bold element, used in the hero and the anatomy section */
+.stage { max-width: 400px; margin: 0 auto; }
+.printer { position: relative; height: 58px; background: linear-gradient(#eef3f2, #cfd8d7); border-radius: 16px 16px 8px 8px; box-shadow: 0 10px 24px -8px rgba(0,0,0,.6); }
+.printer::after { content: ""; position: absolute; left: 34px; right: 34px; bottom: 9px; height: 7px; border-radius: 4px; background: #1d2526; }
+.led { position: absolute; right: 18px; top: 14px; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 8px var(--mint); }
+.feed { margin: -12px 22px 0; padding: 0 22px 30px; background: var(--kraft) repeating-linear-gradient(90deg, rgba(0,0,0,.035) 0 2px, transparent 2px 9px); border-radius: 0 0 14px 14px; overflow: hidden; box-shadow: inset 0 14px 12px -10px rgba(0,0,0,.45); }
+.feed .label { animation: feed 1.5s steps(18, end) .5s both; }
+@keyframes feed { from { transform: translateY(-104%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .feed .label { animation: none; } }
+.label { background: #fff; color: #000; border-radius: 0 0 6px 6px; padding: 16px 16px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; text-align: left; font-family: Arial, Helvetica, sans-serif; /* same font the extension prints with */ box-shadow: 0 14px 22px -12px rgba(60,35,10,.55); }
+.label p { margin: 0; }
+.l-top { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; border-bottom: 2px solid #000; padding-bottom: 9px; margin-bottom: 10px; font-weight: 700; font-size: 13px; }
+.l-top img { filter: grayscale(1) contrast(1.5); border-radius: 6px; }
+.l-buyer { font: 700 clamp(18px, 4.6vw, 21px)/1.15 Arial, Helvetica, sans-serif; overflow-wrap: break-word; }
+@media (max-width: 420px) { .feed { margin: -12px 10px 0; padding: 0 12px 24px; } .l-box { min-width: 62px; padding: 6px 8px; } .l-box strong { font-size: 38px; } }
+.l-item { font-size: 14px; line-height: 1.35; margin: 4px 0 10px !important; }
+.l-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.l-box { background: #000; color: #fff; border-radius: 4px; padding: 6px 12px 8px; text-align: center; align-self: start; min-width: 74px; }
+.l-box span { display: block; font-size: 12px; font-weight: 600; }
+.l-box strong { display: block; font: 700 46px/1 Arial, Helvetica, sans-serif; }
+.stage-note { margin: 16px auto 0; max-width: 360px; text-align: center; font-size: 14px; color: var(--ink-muted); }
+.note { padding: 18px 0; border-bottom: 1px solid var(--line); background: var(--card); }
+.note p { margin: 0; max-width: 860px; }
+.how { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 56px; align-items: center; }
+.how .steps { grid-template-columns: 1fr; }
+.how .steps li { position: relative; padding: 18px 20px 18px 72px; }
+.how .steps li::before { position: absolute; left: 20px; top: 18px; margin: 0; }
+.anatomy { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+.anatomy-stage { background: var(--kraft) repeating-linear-gradient(90deg, rgba(0,0,0,.035) 0 2px, transparent 2px 9px); border-radius: 18px; padding: 56px 36px; }
+.anatomy-stage .label { max-width: 380px; margin: 0 auto; border-radius: 6px; transform: rotate(-2deg); }
+.parts { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; margin: 0; }
+.parts dt { font: 700 19px/1.3 "Space Grotesk", sans-serif; margin-bottom: 4px; }
+.parts dd { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 860px) { .how, .anatomy { grid-template-columns: 1fr; gap: 32px; } .parts { grid-template-columns: 1fr; gap: 18px; } .anatomy-stage { padding: 40px 20px; } }
 .hero .lead strong { color: var(--ink-text); }
 .hero .small, .hero .small strong { color: var(--ink-muted); }
 .hero a:not(.btn) { color: var(--mint); }
@@ -234,7 +272,7 @@ tr:last-child td { border-bottom: 0; }
 <div class="wrap bar">
 <a class="brand" href="./"><img src="img/icon.png?v=2" alt="" width="36" height="36"><span>Live Labels</span></a>
 <nav class="nav" aria-label="Main">
-<a href="#how">How it works</a><a href="#platforms">Platforms</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="live-labels-alternatives.html">Compare</a>
+<a href="#how">How it works</a><a href="#platforms">Platforms</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="live-labels-alternatives.html">Compare</a><a class="nav-login" href="account/">Log in</a>
 </nav>
 <div class="actions"><span class="langs"><a href="es/" hreflang="es" lang="es">ES</a> · <a href="de/" hreflang="de" lang="de">DE</a></span><a class="btn btn-ghost" href="account/">Log in</a><a class="btn btn-teal" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site">Add to Chrome</a></div>
 </div>
@@ -243,30 +281,35 @@ tr:last-child td { border-bottom: 0; }
 <section class="hero">
 <div class="wrap hero-grid">
 <div class="hero-copy">
-<p class="eyebrow">Chrome extension for live sellers</p>
-<h1>Auto-print sale labels for Whatnot, TikTok Shop, eBay Live and Poshmark shows</h1>
-<p class="lead"><strong>Live Labels is a Chrome extension for live sellers.</strong> The moment an item sells in your Whatnot, TikTok Shop, eBay Live or Poshmark show, it prints a label on your thermal printer with the lot number, the buyer's username, the item, the price, the buyer's box number and your shop logo. No typing, no sticky notes, no sorting out who bought what after the show.</p>
-<div class="cta-row"><a class="btn btn-mint" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site">Add to Chrome – free for 14 days or 3 shows</a><a class="btn btn-outline-light" href="#demo">Watch the demo</a></div>
+<p class="slogan">Every sale in your live show prints its own label</p>
+<h1 class="platforms">Auto-print sale labels for Whatnot, TikTok Shop, eBay Live and Poshmark shows</h1>
+<p class="lead"><strong>Live Labels is a Chrome extension for live sellers.</strong> The moment an item sells, your thermal printer prints the lot number, the buyer, the item, the price, the buyer's box number and your shop logo. No typing, no sticky notes, no sorting out who bought what after the show.</p>
+<div class="cta-row"><a class="btn btn-mint" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site">Add to Chrome – free for 14 days or 3 shows</a><a class="btn btn-outline-light" href="#demo">Watch the 7-second demo</a></div>
 <span class="small"><strong>Free for 14 days or your first 3 shows, whichever is longer · No card required.</strong> Then $10/month or $99/year.</span>
 <p class="small"><span class="stars" aria-hidden="true">★★★★★</span> Rated 5.0 on the <a href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke/reviews?utm_source=website&amp;utm_medium=rating&amp;utm_campaign=site">Chrome Web Store</a>.</p>
 </div>
-<figure class="hero-media" id="demo">
-<video class="reel" controls muted playsinline preload="metadata" poster="img/box-number-demo.jpg" width="540" height="960" aria-label="7-second demo: a sale closes during a live show, the label prints, and it shows the buyer's box number">
-  <source src="img/box-number-demo.mp4" type="video/mp4">
-</video>
-<figcaption>7 seconds: a sale closes, the label prints, and it says which box the item goes in.</figcaption>
-</figure>
+<div class="hero-media">
+<div class="stage" role="img" aria-label="A Live Labels sale label coming out of a thermal printer: box 7, buyer @cardqueen88, Pokémon Scarlet and Violet booster pack, lot 23, $14.00">
+<div class="printer"><span class="led"></span></div>
+<div class="feed"><div class="label">
+  <p class="l-top"><img src="img/icon.png?v=2" alt="" width="28" height="28">Your shop logo here</p>
+  <div><p class="l-buyer">@cardqueen88</p><p class="l-item">Pokémon Scarlet &amp; Violet booster pack</p><p class="l-meta"><span>Lot #23</span><span>$14.00</span><span>10:43 PM</span></p></div>
+  <p class="l-box"><span>Box</span><strong>7</strong></p>
+</div></div>
+</div>
+<p class="stage-note">Box 7 is this buyer's box for the whole show. Everything they win prints with the same number.</p>
+</div>
 </div>
 </section>
 
-<section class="band">
+<section class="note">
 <div class="wrap">
-<img class="wide" src="img/marquee.webp" alt="Two printed Live Labels sale labels for buyer @cardqueen88, both marked BOX 1, with lot number, item, price and a shop logo" width="1400" height="560" fetchpriority="high">
 <p class="small"><strong>Good to know:</strong> these are sorting labels for your show, not postage. Your shipping labels still come from Whatnot, TikTok Shop, eBay or Poshmark. You need Chrome on a computer with your show page open, and a label printer.</p>
 </div>
 </section>
 
-<section id="how" class="wrap section">
+<section id="how" class="wrap section how">
+<div>
 <h2>How to auto-print labels in a live show</h2>
 <ol class="steps">
   <li>Add Live Labels to Chrome and run the setup wizard. It connects your label printer and prints a test label in about two minutes.</li>
@@ -274,6 +317,13 @@ tr:last-child td { border-bottom: 0; }
   <li>Open the Live Labels side panel and turn on <strong>Auto-print</strong>.</li>
   <li>Sell. Every time an auction ends or an item sells, a label comes out of your printer. Stick it on the item and keep the show going.</li>
 </ol>
+</div>
+<figure class="side-video" id="demo">
+<video class="reel" controls muted playsinline preload="metadata" poster="img/box-number-demo.jpg" width="540" height="960" aria-label="7-second demo: a sale closes during a live show, the label prints, and it shows the buyer's box number">
+  <source src="img/box-number-demo.mp4" type="video/mp4">
+</video>
+<figcaption>7 seconds: a sale closes, the label prints, and it says which box the item goes in.</figcaption>
+</figure>
 </section>
 
 <section id="platforms" class="tint"><div class="wrap section split">
@@ -299,13 +349,19 @@ tr:last-child td { border-bottom: 0; }
 
 <section id="labels" class="wrap section">
 <h2>What prints on each label</h2>
-<div class="grid">
-  <div class="card"><h3>Lot number</h3>Counts up on its own, so every sale has a number you can match later.</div>
-  <div class="card"><h3>Buyer and box number</h3>Each buyer gets their own box number. Buy three items, and all three labels say the same box, so their items go in one package.</div>
-  <div class="card"><h3>Item and price</h3>Taken from the sale announcement on the show page, exactly as the buyer saw it.</div>
-  <div class="card"><h3>Your logo</h3>Printed in crisp black and white for thermal printers, on every label.</div>
+<div class="anatomy">
+<div class="anatomy-stage"><div class="label" aria-hidden="true">
+  <p class="l-top"><img src="img/icon.png?v=2" alt="" width="28" height="28" loading="lazy">Your shop logo here</p>
+  <div><p class="l-buyer">@cardqueen88</p><p class="l-item">Pokémon Scarlet &amp; Violet booster pack</p><p class="l-meta"><span>Lot #23</span><span>$14.00</span><span>10:43 PM</span></p></div>
+  <p class="l-box"><span>Box</span><strong>7</strong></p>
+</div></div>
+<dl class="parts">
+  <div><dt>Lot number</dt><dd>Counts up on its own, so every sale has a number you can match later.</dd></div>
+  <div><dt>Buyer and box number</dt><dd>Each buyer gets their own box number. Buy three items, and all three labels say the same box, so their items go in one package.</dd></div>
+  <div><dt>Item and price</dt><dd>Taken from the sale announcement on the show page, exactly as the buyer saw it.</dd></div>
+  <div><dt>Your logo</dt><dd>Printed in crisp black and white for thermal printers, on every label.</dd></div>
+</dl>
 </div>
-<img class="wide" src="img/store-boxes.webp" alt="Three sale labels for the same buyer, each marked BOX 1 (1st, 2nd and 3rd item), so the whole order is packed together" width="1280" height="800" loading="lazy">
 </section>
 
 <section id="features" class="tint"><div class="wrap section">
@@ -320,8 +376,7 @@ tr:last-child td { border-bottom: 0; }
   <li><strong>Show controls:</strong> start an auction, run a giveaway or send your shop link to the chat from a shortcut key, macro pad or Stream Deck (beta)</li>
   <li>Turns auto-print off when your show ends, if you like</li>
   <li>Labels printed today, this month and all time</li>
-  <li>eBay Live auctions: pick eBay Live in the side panel, open your show's page on ebay.com, and each auction that ends prints a label. Buy It Now sales are not read yet.</li>
-  <li>Poshmark Posh Show auctions: pick Poshmark in the side panel, open the show on poshmark.com, and each auction that ends prints a label with the winner, the item and the winning bid. Buy Now sales and giveaways are not read yet.</li>
+  <li>eBay Live and Poshmark auctions: each auction that ends prints a label (see <a href="#platforms">what works where</a>)</li>
   <li>Palmstreet (beta), and any other live-selling site you add in Settings</li>
 </ul>
 </div></section>
@@ -390,7 +445,7 @@ tr:last-child td { border-bottom: 0; }
 <div><p class="foot-h">Legal</p><a href="terms.html">Terms of Service</a><a href="refund.html">Refund and cancellation</a><a href="privacy.html">Privacy policy</a></div>
 <div><p class="foot-h">More</p><a href="es/" hreflang="es" lang="es">Español</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="llms.txt">llms.txt</a><a href="pricing.md">pricing.md</a></div>
 </div>
-<div class="wrap foot-note small">Live Labels, version 1.30.3. Last updated December 8, 2026. Not affiliated with Whatnot, TikTok, eBay or Poshmark. Printer brand names are trademarks of their owners and are used only to describe compatibility.</div>
+<div class="wrap foot-note small">Live Labels, version 1.30.3. Last updated December 14, 2026. Not affiliated with Whatnot, TikTok, eBay or Poshmark. Printer brand names are trademarks of their owners and are used only to describe compatibility.</div>
 </footer>
 </body>
 </html>
