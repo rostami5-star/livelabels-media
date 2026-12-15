@@ -270,6 +270,8 @@ tr:last-child td { border-bottom: 0; }
 .short { display: none; }
 @media (max-width: 600px) { .long { display: none; } .short { display: inline; } }
 .plan > p:nth-of-type(2) { margin-bottom: 4px; }
+/* Dark mode: dark text on the light teal button and step numbers */
+@media (prefers-color-scheme: dark) { .steps li::before, .btn-teal { color: #071c1f; } }
 </style>
 </head>
 <body>
