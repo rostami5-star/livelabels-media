@@ -96,7 +96,7 @@
      "name": "¿Qué datos recoge Live Labels?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Lee los anuncios de venta de tu página de directo solo para imprimir tus etiquetas. Tu historial de ventas, tu logo y tus ajustes se quedan en tu navegador. Sin anuncios, sin analítica y sin rastreo."
+      "text": "Lee los anuncios de venta de tu página de directo solo para imprimir tus etiquetas. Tu historial de ventas, tu logo y tus ajustes se quedan en tu navegador. Sin anuncios, sin rastreo entre sitios web y sin venta de datos. Lo único que se envía son cinco recuentos anónimos de configuración (sin datos de ventas), que puedes desactivar."
      }
     },
     {
@@ -112,61 +112,246 @@
  ]
 }
 </script>
+<link rel="preload" href="../fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root { --bg: #f5fbfa; --card: #fff; --text: #0b2f33; --muted: #4f6b6e; --teal: #0f6e73; --teal2: #14857f; --mint: #6fe3c1; --fuchsia: #e0218a; --line: #d6e9e7; color-scheme: light dark; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #071c1f; --card: #0d2a2e; --text: #e8f6f4; --muted: #9dbcbc; --line: #1d4448; --teal: #5fd4c4; } }
+@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(../fonts/inter-latin-var.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500; font-display: swap; src: url(../fonts/space-grotesk-latin-500.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 700; font-display: swap; src: url(../fonts/space-grotesk-latin-700.woff2) format("woff2"); }
+:root { --bg: #f5fbfa; --card: #fff; --tint: #eaf6f4; --text: #0b2f33; --muted: #4f6b6e; --teal: #0f6e73; --teal-d: #0b5559; --mint: #6fe3c1; --fuchsia: #e0218a; --line: #d6e9e7; --ink: #071c1f; --ink2: #0d2a2e; --ink-line: #1d4448; --ink-text: #e8f6f4; --ink-muted: #9dbcbc; --kraft: #c89b62; --kraft-d: #a97c46; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #071c1f; --card: #0d2a2e; --tint: #0a2326; --text: #e8f6f4; --muted: #9dbcbc; --line: #1d4448; --teal: #5fd4c4; --teal-d: #6fe3c1; } }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-main, header, footer { max-width: 920px; margin: 0 auto; padding: 0 16px; }
-header { display: flex; align-items: center; gap: 12px; padding-top: 20px; }
-header img { width: 40px; height: 40px; }
-header b { font-size: 18px; }
-h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.15; margin: 36px 0 12px; letter-spacing: -0.02em; }
-h2 { font-size: 26px; margin: 48px 0 12px; }
-h3 { font-size: 19px; margin: 22px 0 6px; }
-p.lead { font-size: 20px; color: var(--muted); max-width: 720px; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, .price, .brand span, .foot-name { font-family: "Space Grotesk", Inter, sans-serif; letter-spacing: -0.01em; }
+h2 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.2; margin: 0 0 18px; }
+h3 { font-size: 19px; margin: 0 0 6px; }
 a { color: var(--teal); }
-.cta { display: inline-block; background: var(--fuchsia); color: #fff; text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 12px; margin: 8px 12px 8px 0; }
+img, video { max-width: 100%; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 72px 24px; }
+.narrow { max-width: 860px; }
+.tint { background: var(--tint); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .small { font-size: 14px; color: var(--muted); }
-img.wide { width: 100%; height: auto; border-radius: 16px; margin: 24px 0 8px; display: block; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
-.card h3 { margin-top: 0; }
-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 14px; overflow: hidden; }
-th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
-ol li, ul li { margin: 4px 0; }
-footer { margin-top: 56px; padding-bottom: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
-video.reel { width: 100%; max-width: 320px; height: auto; aspect-ratio: 9 / 16; border-radius: 16px; margin: 24px auto 8px; display: block; background: #000; }
+.muted { color: var(--muted); }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--card); padding: 8px 12px; z-index: 50; }
+.skip:focus { left: 8px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 15px; }
+.btn-teal { background: var(--teal); color: #fff; }
+.btn-teal:hover { background: var(--teal-d); color: #fff; }
+.btn-ghost { color: var(--text); border: 1px solid var(--line); }
+.btn-outline { color: var(--teal); border: 1px solid var(--teal); }
+.btn-mint { background: var(--mint); color: #071c1f; font-weight: 700; padding: 14px 22px; }
+.btn-mint:hover { background: #8ff0d3; color: #071c1f; }
+.btn-outline-light { color: var(--ink-text); border: 1px solid #5fd4c4; padding: 14px 22px; }
+.btn-outline-light:hover { color: #fff; }
+header.site { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 12px; padding-bottom: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 20px; }
+.brand img { border-radius: 8px; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; }
+.nav a { color: var(--text); text-decoration: none; padding: 8px 0; white-space: nowrap; }
+.nav .nav-login { display: none; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 6px; }
+.hero a:focus-visible, .site-foot a:focus-visible, .plan-best a:focus-visible { outline-color: var(--mint); }
+.nav a:hover { color: var(--teal); }
+.actions { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.langs { font-size: 14px; color: var(--muted); }
+.langs a { color: var(--muted); text-decoration: none; }
+@media (max-width: 900px) { .nav { order: 3; width: 100%; overflow-x: auto; flex-wrap: nowrap; gap: 18px; font-size: 14px; scrollbar-width: none; } .nav::-webkit-scrollbar { display: none; } .nav a { padding: 12px 0; } .nav { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; } .langs { display: none; } .bar { padding-top: 10px; padding-bottom: 6px; gap: 6px 16px; } }
+@media (max-width: 600px) { .actions .btn-ghost { display: none; } .nav .nav-login { display: inline; } .brand { font-size: 18px; min-height: 44px; } .brand img { width: 30px; height: 30px; } .actions .btn { min-height: 40px; padding: 8px 14px; } }
+.hero { background: var(--ink); color: var(--ink-text); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 48px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; padding-top: 32px; padding-bottom: 48px; } .hero .lead { font-size: 17px; } }
+/* The h1 keeps the keyword wording the SEO work relies on; the big slogan above it is display text */
+.hero .slogan { font: 700 clamp(32px, 5vw, 58px)/1.04 "Space Grotesk", Inter, sans-serif; letter-spacing: -0.025em; margin: 0 0 16px; max-width: 13ch; color: var(--ink-text); }
+.hero h1.platforms { margin: 0 0 18px; color: var(--mint); font: 600 17px/1.45 Inter, sans-serif; letter-spacing: 0; }
+.hero .lead { font-size: 18px; color: var(--ink-muted); margin: 0 0 26px; max-width: 34em; }
+/* The printed label: the one bold element, used in the hero and the anatomy section */
+.stage { max-width: 400px; margin: 0 auto; }
+.printer { position: relative; height: 58px; background: linear-gradient(#eef3f2, #cfd8d7); border-radius: 16px 16px 8px 8px; box-shadow: 0 10px 24px -8px rgba(0,0,0,.6); }
+.printer::after { content: ""; position: absolute; left: 34px; right: 34px; bottom: 9px; height: 7px; border-radius: 4px; background: #1d2526; }
+.led { position: absolute; right: 18px; top: 14px; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 8px var(--mint); }
+.feed { margin: -12px 22px 0; padding: 0 22px 30px; background: var(--kraft) repeating-linear-gradient(90deg, rgba(0,0,0,.035) 0 2px, transparent 2px 9px); border-radius: 0 0 14px 14px; overflow: hidden; box-shadow: inset 0 14px 12px -10px rgba(0,0,0,.45); }
+.feed .label { animation: feed 1.5s steps(18, end) .5s both; }
+@keyframes feed { from { transform: translateY(-104%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .feed .label { animation: none; } }
+.label { background: #fff; color: #000; border-radius: 0 0 6px 6px; padding: 16px 16px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; text-align: left; font-family: Arial, Helvetica, sans-serif; /* same font the extension prints with */ box-shadow: 0 14px 22px -12px rgba(60,35,10,.55); }
+.label p { margin: 0; }
+.l-top { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; border-bottom: 2px solid #000; padding-bottom: 9px; margin-bottom: 10px; font-weight: 700; font-size: 13px; }
+.l-top img { filter: grayscale(1) contrast(1.5); border-radius: 6px; }
+.l-buyer { font: 700 clamp(18px, 4.6vw, 21px)/1.15 Arial, Helvetica, sans-serif; overflow-wrap: break-word; }
+@media (max-width: 420px) { .feed { margin: -12px 10px 0; padding: 0 12px 24px; } .l-box { min-width: 62px; padding: 6px 8px; } .l-box strong { font-size: 38px; } }
+.l-item { font-size: 14px; line-height: 1.35; margin: 4px 0 10px !important; }
+.l-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.l-box { background: #000; color: #fff; border-radius: 4px; padding: 6px 12px 8px; text-align: center; align-self: start; min-width: 74px; }
+.l-box span { display: block; font-size: 12px; font-weight: 600; }
+.l-box strong { display: block; font: 700 46px/1 Arial, Helvetica, sans-serif; }
+.stage-note { margin: 16px auto 0; max-width: 360px; text-align: center; font-size: 14px; color: var(--ink-muted); }
+.note { padding: 18px 0; border-bottom: 1px solid var(--line); background: var(--card); }
+.note p { margin: 0; max-width: 860px; }
+.how { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 56px; align-items: center; }
+.how .steps { grid-template-columns: 1fr; }
+.how .steps li { position: relative; padding: 18px 20px 18px 72px; }
+.how .steps li::before { position: absolute; left: 20px; top: 18px; margin: 0; }
+.anatomy { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+.anatomy-stage { background: var(--kraft) repeating-linear-gradient(90deg, rgba(0,0,0,.035) 0 2px, transparent 2px 9px); border-radius: 18px; padding: 56px 36px; }
+.anatomy-stage .label { max-width: 380px; margin: 0 auto; border-radius: 6px; transform: rotate(-2deg); }
+.parts { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; margin: 0; }
+.parts dt { font: 700 19px/1.3 "Space Grotesk", sans-serif; margin-bottom: 4px; }
+.parts dd { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 860px) { .how, .anatomy { grid-template-columns: 1fr; gap: 32px; } .parts { grid-template-columns: 1fr; gap: 18px; } .anatomy-stage { padding: 40px 20px; } }
+.hero .lead strong { color: var(--ink-text); }
+.hero .small, .hero .small strong { color: var(--ink-muted); }
+.hero a:not(.btn) { color: var(--mint); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
 .stars { color: #f5a623; letter-spacing: 2px; }
+.hero-media { margin: 0; text-align: center; }
+video.reel { width: 100%; max-width: 300px; height: auto; aspect-ratio: 9 / 16; border-radius: 18px; display: block; margin: 0 auto 10px; background: #000; border: 1px solid var(--ink-line); }
+figcaption { font-size: 14px; color: var(--muted); }
+.hero figcaption { color: var(--ink-muted); }
+.band { padding: 40px 0 8px; }
+.band img.wide { width: 100%; height: auto; border-radius: 18px; display: block; margin: 0 0 16px; border: 1px solid var(--line); }
+.band .small { max-width: 760px; }
+img.wide { width: 100%; height: auto; border-radius: 16px; display: block; margin-top: 24px; border: 1px solid var(--line); }
+.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+.steps li::before { content: counter(s); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 700; margin-bottom: 12px; font-family: "Space Grotesk", sans-serif; }
+.split { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr); gap: 40px; align-items: center; }
+#printers.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+#printers img.wide { margin-top: 0; }
+@media (max-width: 860px) { .split, #printers.split { grid-template-columns: minmax(0, 1fr); } }
+.side-video { margin: 0; text-align: center; }
+.table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 14px; }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 14px; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+.checks { list-style: none; padding: 0; margin: 0; columns: 2 320px; column-gap: 40px; }
+.checks li { break-inside: avoid; position: relative; padding: 0 0 12px 30px; }
+.checks li::before { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 9px; border-left: 3px solid var(--teal); border-bottom: 3px solid var(--teal); transform: rotate(-45deg); }
+.sub { color: var(--muted); margin: -8px 0 24px; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-bottom: 18px; }
+.plan { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 6px; }
+.plan p { margin: 0; }
+.plan .btn { margin-top: auto; }
+.plan .muted { margin-bottom: 16px; font-size: 15px; }
+.price { font-size: 42px; font-weight: 700; line-height: 1.1; margin: 4px 0 6px !important; }
+.price span { font-size: 16px; font-weight: 500; color: var(--muted); margin-left: 4px; font-family: Inter, sans-serif; }
+.plan-best { background: var(--ink); color: var(--ink-text); border-color: var(--ink); }
+.plan-best .muted, .plan-best .price span { color: var(--ink-muted); }
+.badge { align-self: flex-start; background: #c51b78; color: #fff; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 6px; }
+.faq details { border-bottom: 1px solid var(--line); padding: 4px 0; }
+.faq summary { cursor: pointer; list-style: none; padding: 14px 32px 14px 0; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 10px; font-size: 24px; color: var(--teal); }
+.faq details[open] summary::after { content: "–"; }
+.faq summary h3 { display: inline; font-size: 18px; margin: 0; }
+.faq details p { margin: 0 0 16px; color: var(--muted); }
+.quote { margin: 20px 0 0; }
+.quote p { margin: 0 0 6px; }
+.guides { list-style: none; padding: 0; margin: 0 0 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; }
+.guides a { display: block; height: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; text-decoration: none; font-weight: 500; }
+.guides a:hover { border-color: var(--teal); }
+.final-cta { background: var(--ink); color: var(--ink-text); text-align: center; padding: 64px 0; }
+.final-cta p { color: var(--ink-muted); margin: 0 0 22px; }
+.site-foot { background: var(--ink); color: var(--ink-muted); border-top: 1px solid var(--ink-line); padding: 48px 0 32px; font-size: 14px; }
+.site-foot a { color: var(--ink-muted); display: block; padding: 4px 0; text-decoration: none; }
+.site-foot a:hover { color: var(--ink-text); }
+.foot-grid { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 28px; }
+@media (max-width: 860px) { .foot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .site-foot a { padding: 12px 0; } }
+.foot-brand a { display: inline; }
+.foot-name { color: var(--ink-text); font-weight: 700; font-size: 18px; margin: 0 0 8px; }
+.foot-h { color: var(--ink-text); font-weight: 600; margin: 0 0 6px; }
+.foot-note { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--ink-line); color: var(--ink-muted); }
+/* Translated pages: longer words need a little more room */
+.hero .slogan { max-width: 15ch; font-size: clamp(30px, 4.6vw, 52px); hyphens: manual; }
+.short { display: none; }
+@media (max-width: 600px) { .long { display: none; } .short { display: inline; } }
+.plan > p:nth-of-type(2) { margin-bottom: 4px; }
 </style>
 </head>
 <body>
-<header><img src="../img/icon.png?v=2" alt="Live Labels logo" width="40" height="40"><b>Live Labels</b> <span class="small" style="margin-left:auto"><a href="../">English</a> · <a href="../es/">Español</a> · <a href="../de/">Deutsch</a></span><a href="../account/" style="margin-left:14px;display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:600;color:var(--text)">Iniciar sesión</a></header>
-<main>
-<h1>Etiquetas de venta automáticas para tus directos de Whatnot, TikTok Shop, eBay Live y Poshmark</h1>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="./"><img src="../img/icon.png?v=2" alt="" width="36" height="36"><span>Live Labels</span></a>
+<nav class="nav" aria-label="Principal">
+<a href="#how">Cómo funciona</a><a href="#labels">La etiqueta</a><a href="#features">Funciones</a><a href="#pricing">Precios</a><a href="#faq">Preguntas</a><a class="nav-login" href="../account/">Iniciar sesión</a>
+</nav>
+<div class="actions"><span class="langs"><a href="../" hreflang="en" lang="en">EN</a> · <a href="../de/" hreflang="de" lang="de">DE</a></span><a class="btn btn-ghost" href="../account/">Iniciar sesión</a><a class="btn btn-teal" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Añadir a Chrome</a></div>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="slogan">Cada venta de tu directo imprime su propia etiqueta</p>
+<h1 class="platforms">Etiquetas de venta automáticas para tus directos de Whatnot, TikTok Shop, eBay Live y Poshmark</h1>
 <p class="lead"><strong>Live Labels es una extensión de Chrome para vendedores en directo.</strong> En cuanto se vende un artículo en tu directo, imprime una etiqueta en tu impresora térmica con el número de lote, el usuario del comprador, el artículo, el precio, el número de caja del comprador y el logo de tu tienda. Sin escribir a mano, sin pósits y sin adivinar después quién compró qué.</p>
-<p class="small"><strong>Importante:</strong> son etiquetas para ordenar tus ventas, no de envío. Tus etiquetas de envío siguen saliendo de Whatnot, TikTok Shop, eBay o Poshmark. Necesitas Chrome en un ordenador con la página de tu directo abierta y una impresora de etiquetas.</p>
-<a class="cta" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Añadir a Chrome – gratis 14 días o 3 shows</a>
-<span class="small">Después 10 $/mes o 99 $/año. Sin tarjeta para empezar.</span>
+<div class="cta-row"><a class="btn btn-mint" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Añadir a Chrome – gratis 14 días o 3 shows</a><a class="btn btn-outline-light" href="#demo">Ver la demo de 15 segundos</a></div>
+<p class="small">Después 10 $/mes o 99 $/año. Sin tarjeta para empezar.</p>
 <p class="small">La extensión está disponible en español: elige el idioma en Ajustes o deja que siga el idioma de Chrome.</p>
-<img class="wide" src="../img/marquee.webp" alt="Dos etiquetas de venta impresas por Live Labels para el comprador @cardqueen88, ambas con CAJA 1 (BOX 1), lote, artículo, precio y logo" width="1400" height="560" fetchpriority="high">
+</div>
+<div class="hero-media">
+<div class="stage" role="img" aria-label="Una etiqueta de venta de Live Labels saliendo de una impresora térmica: caja 7, comprador @cardqueen88, sobre de Pokémon Escarlata y Púrpura, lote 23, 14,00 $">
+<div class="printer"><span class="led"></span></div>
+<div class="feed"><div class="label">
+  <p class="l-top"><img src="../img/icon.png?v=2" alt="" width="28" height="28">El logo de tu tienda</p>
+  <div><p class="l-buyer">@cardqueen88</p><p class="l-item">Sobre de Pokémon Escarlata y Púrpura</p><p class="l-meta"><span>Lot #23</span><span>$14.00</span><span>22:43</span></p></div>
+  <p class="l-box"><span>Box</span><strong>7</strong></p>
+</div></div>
+</div>
+<p class="stage-note">La caja 7 (BOX 7) es la de este comprador durante todo el directo. Todo lo que gane se imprime con el mismo número.</p>
+</div>
+</div>
+</section>
+
+<section class="note">
+<div class="wrap">
+<p class="small"><strong>Importante:</strong> son etiquetas para ordenar tus ventas, no de envío. Tus etiquetas de envío siguen saliendo de Whatnot, TikTok Shop, eBay o Poshmark. Necesitas Chrome en un ordenador con la página de tu directo abierta y una impresora de etiquetas.</p>
+</div>
+</section>
+
+<section id="how" class="wrap section how">
+<div>
 <h2>Cómo imprimir etiquetas automáticamente en un directo</h2>
-<ol>
+<ol class="steps">
   <li>Añade Live Labels a Chrome y sigue el asistente de configuración. Conecta tu impresora de etiquetas e imprime una etiqueta de prueba en unos dos minutos.</li>
   <li>Abre tu directo de Whatnot, TikTok Shop, eBay Live o Poshmark en Chrome. (Para eBay Live o Poshmark, elígelo antes en el panel lateral.)</li>
   <li>Abre el panel lateral de Live Labels y activa la <strong>impresión automática</strong>.</li>
   <li>Vende. Cada vez que termina una subasta o se vende un artículo, sale una etiqueta de tu impresora. Pégala en el artículo y sigue con el directo.</li>
 </ol>
-<video class="reel" controls muted playsinline preload="none" poster="../img/label-prints-itself.jpg" width="540" height="960"><source src="../img/label-prints-itself.mp4" type="video/mp4"></video>
-<h2>Qué se imprime en cada etiqueta</h2>
-<div class="grid">
-  <div class="card"><h3>Número de lote</h3>Se numera solo, así cada venta tiene un número que puedes cotejar después.</div>
-  <div class="card"><h3>Comprador y número de caja</h3>Cada comprador recibe su propio número de caja. Si compra tres artículos, las tres etiquetas llevan la misma caja y sus artículos van en un solo paquete.</div>
-  <div class="card"><h3>Artículo y precio</h3>Tomados del anuncio de venta en la página del directo, tal como los vio el comprador.</div>
-  <div class="card"><h3>Tu logo</h3>Impreso en blanco y negro nítido para impresoras térmicas, en cada etiqueta.</div>
 </div>
+<figure class="side-video" id="demo">
+<video class="reel" controls muted playsinline preload="none" poster="../img/label-prints-itself.jpg" width="540" height="960" aria-label="Vídeo de 15 segundos: se vende un artículo en un directo y Live Labels imprime la etiqueta">
+  <source src="../img/label-prints-itself.mp4" type="video/mp4">
+</video>
+<figcaption>15 segundos: se vende un artículo y la etiqueta se imprime sola.</figcaption>
+</figure>
+</section>
+
+<section id="labels" class="tint"><div class="wrap section">
+<h2>Qué se imprime en cada etiqueta</h2>
+<div class="anatomy">
+<div class="anatomy-stage"><div class="label" aria-hidden="true">
+  <p class="l-top"><img src="../img/icon.png?v=2" alt="" width="28" height="28">El logo de tu tienda</p>
+  <div><p class="l-buyer">@cardqueen88</p><p class="l-item">Sobre de Pokémon Escarlata y Púrpura</p><p class="l-meta"><span>Lot #23</span><span>$14.00</span><span>22:43</span></p></div>
+  <p class="l-box"><span>Box</span><strong>7</strong></p>
+</div></div>
+<dl class="parts">
+  <div><dt>Número de lote</dt><dd>Se numera solo, así cada venta tiene un número que puedes cotejar después.</dd></div>
+  <div><dt>Comprador y número de caja</dt><dd>Cada comprador recibe su propio número de caja. Si compra tres artículos, las tres etiquetas llevan la misma caja y sus artículos van en un solo paquete.</dd></div>
+  <div><dt>Artículo y precio</dt><dd>Tomados del anuncio de venta en la página del directo, tal como los vio el comprador.</dd></div>
+  <div><dt>Tu logo</dt><dd>Impreso en blanco y negro nítido para impresoras térmicas, en cada etiqueta.</dd></div>
+</dl>
+</div>
+</div></section>
+
+<section id="features" class="wrap section">
 <h2>Funciones</h2>
-<ul>
+<ul class="checks">
   <li>Detecta cada venta en la página del directo e imprime al momento</li>
   <li>Todas las ventas en el panel lateral, con reimpresión en un clic</li>
   <li>Imprime una etiqueta a mano para ventas fuera de cámara</li>
@@ -175,38 +360,63 @@ video.reel { width: 100%; max-width: 320px; height: auto; aspect-ratio: 9 / 16; 
   <li>Subastas de eBay Live y Posh Shows de Poshmark (las ventas de compra directa aún no se leen)</li>
   <li>Un aviso en el panel si las ventas podrían no estar imprimiéndose</li>
 </ul>
+</section>
+
+<section class="tint"><div id="printers" class="wrap section split">
+<div>
 <h2>Funciona con la impresora que ya tienes</h2>
-<p>Las impresoras térmicas USB y Bluetooth imprimen directamente desde Chrome. Cualquier impresora instalada en tu ordenador funciona con el diálogo de impresión de Chrome, y QZ Tray o PrintNode permiten imprimir en silencio en cualquier impresora.</p>
+<p>Las impresoras térmicas USB y Bluetooth imprimen directamente desde Chrome. Cualquier impresora instalada en tu ordenador funciona con el diálogo de impresión de Chrome, y QZ Tray o PrintNode permiten imprimir en silencio en cualquier impresora. Ajustes incluidos para KNAON, JADENS, Nelko, Rongta, Phomemo, MUNBYN, POLONO, iDPRT, Rollo, Arkscan, Zebra, DYMO y Brother QL.</p>
+</div>
+<img class="wide" src="../img/store-printers.webp" alt="Asistente de impresora de Live Labels junto a las 13 marcas de impresoras de etiquetas con ajustes incluidos" width="1280" height="800" loading="lazy">
+</div></section>
+
+<section id="pricing" class="wrap section">
 <h2>Precios</h2>
-<table>
-  <tr><th>Plan</th><th>Precio</th><th>Qué incluye</th></tr>
-  <tr><td>Prueba gratis</td><td>0 $ durante 14 días o tus primeros 3 días de show (lo que dure más)</td><td>Todas las funciones, etiquetas ilimitadas, sin tarjeta</td></tr>
-  <tr><td>Mensual</td><td>10 $ / mes</td><td>Todas las funciones, etiquetas ilimitadas, cancela cuando quieras</td></tr>
-  <tr><td>Anual</td><td>99 $ / año</td><td>Lo mismo que el mensual, dos meses gratis</td></tr>
-</table>
+<div class="plans">
+<div class="plan"><h3>Prueba gratis</h3><p class="price">0 $</p><p>Durante 14 días o tus primeros 3 días de show (lo que dure más).</p><p class="muted">Todas las funciones, etiquetas ilimitadas, sin tarjeta</p><a class="btn btn-outline" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Empezar gratis</a></div>
+<div class="plan"><h3>Mensual</h3><p class="price">10 $<span>/ mes</span></p><p class="muted">Todas las funciones, etiquetas ilimitadas, cancela cuando quieras</p><a class="btn btn-outline" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Empezar gratis, luego mensual</a></div>
+<div class="plan plan-best"><span class="badge">Dos meses gratis</span><h3>Anual</h3><p class="price">99 $<span>/ año</span></p><p class="muted">Lo mismo que el mensual, dos meses gratis</p><a class="btn btn-mint" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Empezar gratis, luego anual</a></div>
+</div>
 <p class="small">Las impresiones de prueba siempre son gratis. Los pagos los gestiona Polar (polar.sh). Precios en dólares estadounidenses.</p>
+</section>
+
+<section id="faq" class="tint"><div class="wrap section narrow">
 <h2>Preguntas frecuentes</h2>
-<h3>¿Cómo imprimo etiquetas automáticamente en un directo de Whatnot?</h3>
-<p>Instala la extensión Live Labels, conecta tu impresora térmica con el asistente, abre tu directo de Whatnot en Chrome, abre el panel lateral de Live Labels y activa la impresión automática. Cada vez que termina una subasta o se vende un artículo, imprime una etiqueta con el lote, el comprador, el artículo, el precio, el número de caja y tu logo.</p>
-<h3>¿Funciona con TikTok Shop LIVE?</h3>
-<p>Sí. Detecta las ventas en las páginas de directos de TikTok Shop en Chrome igual que en Whatnot.</p>
-<h3>¿Qué es un número de caja?</h3>
-<p>Cada comprador de un directo recibe su propio número de caja, impreso en todas sus etiquetas. Si alguien compra tres artículos, las tres etiquetas dicen la misma caja y los empaquetas juntos.</p>
-<h3>¿Cuánto cuesta?</h3>
-<p>Gratis durante 14 días o tus primeros 3 días de show (lo que dure más), con todas las funciones y sin tarjeta. Después, 10 $ al mes o 99 $ al año, con etiquetas ilimitadas.</p>
-<h3>¿Qué datos recoge Live Labels?</h3>
-<p>Lee los anuncios de venta de tu página de directo solo para imprimir tus etiquetas. Tu historial de ventas, tu logo y tus ajustes se quedan en tu navegador. Sin anuncios, sin analítica y sin rastreo.</p>
-<h3>¿Está afiliado a Whatnot o TikTok?</h3>
-<p>No. Live Labels es una herramienta independiente y no está afiliada, respaldada ni patrocinada por Whatnot, TikTok, eBay ni Poshmark.</p>
-<h2>Guías</h2>
-<ul><li><a href="imprimir-etiquetas-tiktok-shop-live.html">Cómo imprimir una etiqueta por cada venta en TikTok Shop LIVE</a></li></ul>
+<div class="faq">
+<details><summary><h3>¿Cómo imprimo etiquetas automáticamente en un directo de Whatnot?</h3></summary><p>Instala la extensión Live Labels, conecta tu impresora térmica con el asistente, abre tu directo de Whatnot en Chrome, abre el panel lateral de Live Labels y activa la impresión automática. Cada vez que termina una subasta o se vende un artículo, imprime una etiqueta con el lote, el comprador, el artículo, el precio, el número de caja y tu logo.</p></details>
+<details><summary><h3>¿Funciona con TikTok Shop LIVE?</h3></summary><p>Sí. Detecta las ventas en las páginas de directos de TikTok Shop en Chrome igual que en Whatnot.</p></details>
+<details><summary><h3>¿Qué es un número de caja?</h3></summary><p>Cada comprador de un directo recibe su propio número de caja, impreso en todas sus etiquetas. Si alguien compra tres artículos, las tres etiquetas dicen la misma caja y los empaquetas juntos.</p></details>
+<details><summary><h3>¿Cuánto cuesta?</h3></summary><p>Gratis durante 14 días o tus primeros 3 días de show (lo que dure más), con todas las funciones y sin tarjeta. Después, 10 $ al mes o 99 $ al año, con etiquetas ilimitadas.</p></details>
+<details><summary><h3>¿Qué datos recoge Live Labels?</h3></summary><p>Lee los anuncios de venta de tu página de directo solo para imprimir tus etiquetas. Tu historial de ventas, tu logo y tus ajustes se quedan en tu navegador. Sin anuncios, sin rastreo entre sitios web y sin venta de datos. Lo único que se envía son cinco recuentos anónimos de configuración (sin datos de ventas), que puedes desactivar.</p></details>
+<details><summary><h3>¿Está afiliado a Whatnot o TikTok?</h3></summary><p>No. Live Labels es una herramienta independiente y no está afiliada, respaldada ni patrocinada por Whatnot, TikTok, eBay ni Poshmark.</p></details>
+</div>
+</div></section>
+
+<section id="about" class="wrap section narrow">
 <h2>Quién hace Live Labels</h2>
 <p>Live Labels lo crea Amir Rostami, vendedor en Whatnot y eBay, en Element 79/47, LLC (Acworth, Georgia, EE. UU.). Escríbele (en inglés) a <a href="mailto:info@element7947.com">info@element7947.com</a>.</p>
-<a class="cta" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Añadir a Chrome – gratis 14 días o 3 shows</a>
+</section>
+
+<section id="guides" class="tint"><div class="wrap section narrow">
+<h2>Guías</h2>
+<ul class="guides" style="margin-bottom:0"><li><a href="imprimir-etiquetas-tiktok-shop-live.html">Cómo imprimir una etiqueta por cada venta en TikTok Shop LIVE</a></li></ul>
+</div></section>
+
+<section class="final-cta"><div class="wrap">
+<h2>Deja que las etiquetas se impriman solas</h2>
+<p>Después 10 $/mes o 99 $/año. Sin tarjeta para empezar.</p>
+<a class="btn btn-mint" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Añadir a Chrome – gratis 14 días o 3 shows</a>
+</div></section>
 </main>
-<footer class="small">
-  <p>Live Labels. Actualizado el 23 de noviembre de 2026. No afiliado a Whatnot, TikTok, eBay ni Poshmark.</p>
-  <p><a href="../terms.html">Términos</a> · <a href="../refund.html">Reembolsos y cancelación</a> · <a href="../privacy.html">Privacidad</a> · <a href="../">English</a></p>
+<footer class="site-foot">
+<div class="wrap foot-grid">
+<div class="foot-brand"><p class="foot-name">Live Labels</p><p>Hecho por Element 79/47, LLC en Acworth, Georgia (EE. UU.). <a href="mailto:info@element7947.com">info@element7947.com</a></p></div>
+<div><p class="foot-h">Producto</p><a href="#pricing">Precios</a><a href="#features">Funciones</a><a href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?hl=es&amp;utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site_es">Chrome Web Store</a></div>
+<div><p class="foot-h">Ayuda</p><a href="#faq">Preguntas frecuentes</a><a href="../account/">Tu cuenta</a><a href="mailto:info@element7947.com">Contacto</a></div>
+<div><p class="foot-h">Legal</p><a href="../terms.html">Términos</a><a href="../refund.html">Reembolsos y cancelación</a><a href="../privacy.html">Privacidad</a></div>
+<div><p class="foot-h">Idiomas</p><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../de/" hreflang="de" lang="de">Deutsch</a></div>
+</div>
+<div class="wrap foot-note small">Live Labels. Actualizado el 15 de diciembre de 2026. No afiliado a Whatnot, TikTok, eBay ni Poshmark.</div>
 </footer>
 </body>
 </html>
