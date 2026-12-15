@@ -261,6 +261,8 @@ tr:last-child td { border-bottom: 0; }
 .foot-name { color: var(--ink-text); font-weight: 700; font-size: 18px; margin: 0 0 8px; }
 .foot-h { color: var(--ink-text); font-weight: 600; margin: 0 0 6px; }
 .foot-note { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--ink-line); color: var(--ink-muted); }
+/* Dark mode: dark text on the light teal button and step numbers */
+@media (prefers-color-scheme: dark) { .steps li::before, .btn-teal { color: #071c1f; } }
 </style>
 
 <script type="application/ld+json">
