@@ -292,10 +292,10 @@
   }
 
   // ================================================================ data
-  const state = { me: null, subs: [], keys: [], orders: [], methods: [], errors: {} };
+  const state = { me: null, subs: [], keys: [], orders: [], methods: [], trial: null, referral: null, errors: {} };
 
   async function loadData() {
-    const [me, subs, keys, orders, methods] = await Promise.allSettled([
+    const [me, subs, keys, orders, methods, trial] = await Promise.allSettled([
       polar('GET', '/v1/customer-portal/customers/me'),
       polar('GET', '/v1/customer-portal/subscriptions/?limit=20'),
       polar('GET', '/v1/customer-portal/license-keys/?limit=20').then((r) =>
@@ -303,6 +303,7 @@
       ),
       polar('GET', '/v1/customer-portal/orders/?limit=50'),
       polar('GET', '/v1/customer-portal/customers/me/payment-methods'),
+      api('/account/trial', { refresh: Session.get()?.refresh }),
     ]);
     if (me.status === 'rejected') throw me.reason;
     state.me = me.value;
@@ -310,6 +311,7 @@
     state.keys = keys.status === 'fulfilled' ? keys.value : [];
     state.orders = orders.status === 'fulfilled' ? (orders.value.items || []).sort((a, b) => b.created_at.localeCompare(a.created_at)) : [];
     state.methods = methods.status === 'fulfilled' ? methods.value.items || [] : [];
+    state.trial = trial.status === 'fulfilled' ? trial.value : null;
     state.errors = { subs: subs.status === 'rejected', keys: keys.status === 'rejected', orders: orders.status === 'rejected' };
   }
 
@@ -360,10 +362,20 @@
     }
 
     if (st.key === 'none') {
+      const t = state.trial?.trial;
+      const r = state.trial?.rules || { days: 14, shows: 3, maxDays: 30 };
+      const trialLine = !t
+        ? `Start your free trial in the Chrome extension: ${r.days} days or your first ${r.shows} show days, whichever lasts longer (up to ${r.maxDays} days). Every feature, unlimited labels.`
+        : t.ended
+          ? `Your free trial ended on <b>${fmtDate(new Date(t.endsAt).toISOString())}</b>. Pick a plan below and labels print again straight away.`
+          : `Started <b>${fmtDate(new Date(t.startedAt).toISOString())}</b>. ${t.showsLeft ? `<b>${t.showsLeft}</b> show day${t.showsLeft === 1 ? '' : 's'} left of ${r.shows}; ends by` : 'Ends'} <b>${fmtDate(new Date(t.endsAt).toISOString())}</b> (${t.daysLeft} day${t.daysLeft === 1 ? '' : 's'} left). Every feature, unlimited labels.`;
+      if (t && !t.ended && t.daysLeft <= 3) {
+        banner = `<div class="notice warn">${icon('alert')}<div class="grow">Your free trial ends in <b>${t.daysLeft} day${t.daysLeft === 1 ? '' : 's'}</b>. Pick a plan so labels keep printing in your next show.</div></div>`;
+      }
       plan = `<div class="card plan">
-          <div class="card-head"><h2>Your plan</h2>${st.badge}</div>
+          <div class="card-head"><h2>Your plan</h2>${t?.ended ? '<span class="badge">Trial ended</span>' : st.badge}</div>
           <div class="plan-name">Free trial</div>
-          <p class="muted" style="margin:6px 0 0">Your trial runs in the Chrome extension: 14 days or your first 3 shows, whichever lasts longer. Every feature, unlimited labels.</p>
+          <p class="muted" style="margin:6px 0 0">${trialLine}</p>
           <div class="actions"><a class="btn btn-teal" href="${esc(C.storeUrl)}" target="_blank" rel="noopener">${icon('chrome')}Get the extension</a><a class="btn btn-ghost" href="/whatnot-auto-print-labels.html">Setup guide</a></div>
         </div>
         <div class="card">${planPicker('Ready to keep printing? Pick a plan')}</div>`;
@@ -407,8 +419,9 @@
         <a class="card stat" href="#help"><div class="k">${icon('help')}Help</div><div class="v">Setup guides</div><div class="s">Printers, platforms and fixes</div></a>
       </div>`;
 
+    const refer = `<a class="card stat" href="#refer" style="margin-top:16px;display:block"><div class="k">${icon('mail')}Refer a friend</div><div class="v">Give 20%, get 20%</div><div class="s">Your friend gets 20% off 3 months; you get 20% off your next renewal.</div></a>`;
     $('[data-view=overview]').innerHTML = `<div class="page-head"><h1>${first ? `Hi ${esc(first)}` : 'Your account'}</h1><p>${esc(state.me?.email || '')}</p></div>
-      ${banner}<div class="stack">${plan}</div>${tiles}`;
+      ${banner}<div class="stack">${plan}</div>${tiles}${refer}`;
   }
 
   function renderLicense() {
@@ -526,7 +539,41 @@
       </div>`;
   }
 
+  // ---------------------------------------------------------------- refer a friend
+  function renderRefer() {
+    const el = $('[data-view=refer]');
+    const head = `<div class="page-head"><h1>Refer a friend</h1><p>Know another live seller? Give them 20% off, and get 20% off yourself.</p></div>`;
+    const how = `<ul class="plan-meta" style="margin-top:12px">
+        <li>Your friend gets <b>20% off their first 3 months</b> with your code.</li>
+        <li>You get <b>20% off your next renewal</b> for every friend who subscribes. Two friends, two renewals at 20% off.</li>
+        <li>Your reward is added to your plan automatically within a day of their first payment.</li></ul>`;
+    const ref = state.referral;
+    if (!ref) {
+      el.innerHTML = `${head}<div class="card"><h2>Your referral code</h2>${how}
+        <div class="actions"><button class="btn btn-teal" data-action="refcode">Get my referral code</button></div></div>`;
+      return;
+    }
+    const link = new URL(C.plans.monthly.checkout);
+    link.searchParams.set('discount_code', ref.code);
+    const share = `I use Live Labels to print a label for every sale in my live shows. Get it here: ${C.storeUrl.split('?')[0]} and use my code ${ref.code} for 20% off your first 3 months.`;
+    state.referralShare = share;
+    el.innerHTML = `${head}<div class="stack">
+      <div class="card"><h2>Your referral code</h2>
+        <div class="plan-name" style="letter-spacing:2px">${esc(ref.code)}</div>${how}
+        <div class="actions">
+          <button class="btn btn-teal" data-action="refcopy" data-text="${esc(ref.code)}">${icon('copy')}Copy code</button>
+          <button class="btn btn-ghost" data-action="refcopy" data-text="${esc(share)}">${icon('copy')}Copy a message to send</button>
+          <button class="btn btn-ghost" data-action="refcopy" data-text="${esc(link.toString())}">${icon('copy')}Copy checkout link</button>
+        </div></div>
+      <div class="grid-3">
+        <div class="card stat"><div class="k">${icon('user')}Friends who subscribed</div><div class="v">${ref.friendsPaid}</div></div>
+        <div class="card stat"><div class="k">${icon('card')}Rewards used</div><div class="v">${ref.rewardsGiven}</div><div class="s">20% off a renewal each</div></div>
+        <div class="card stat"><div class="k">${icon('check')}Rewards waiting</div><div class="v">${ref.rewardsWaiting}</div><div class="s">${ref.rewardsWaiting ? 'Added to your next renewals' : 'Share your code to earn one'}</div></div>
+      </div></div>`;
+  }
+
   function renderAll() {
+    renderRefer();
     renderOverview();
     renderLicense();
     renderBilling();
@@ -547,6 +594,25 @@
   }
 
   const actions = {
+    async refcode(btn) {
+      busy(btn, true);
+      try {
+        state.referral = await api('/account/referral', { refresh: Session.get()?.refresh });
+        renderRefer();
+      } catch (err) {
+        toast(err.message, 'bad');
+      } finally {
+        busy(btn, false);
+      }
+    },
+    async refcopy(btn) {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.text);
+        toast('Copied.');
+      } catch {
+        toast("Couldn't copy. Select the text and copy it yourself.", 'bad');
+      }
+    },
     async copy(btn) {
       const k = keyAt(btn.dataset.key);
       try {
@@ -718,8 +784,8 @@
     $('#menu-list').hidden = true;
   }
 
-  const VIEWS = ['overview', 'license', 'billing', 'profile', 'help'];
-  const TITLES = { overview: 'Your account', license: 'License & computers', billing: 'Billing', profile: 'Profile', help: 'Help' };
+  const VIEWS = ['overview', 'license', 'billing', 'refer', 'profile', 'help'];
+  const TITLES = { overview: 'Your account', license: 'License & computers', billing: 'Billing', refer: 'Refer a friend', profile: 'Profile', help: 'Help' };
   function route(force) {
     if ($('#app').hidden) return;
     const v = force || (VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'overview');
