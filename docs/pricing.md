@@ -1,11 +1,12 @@
 # Pricing – Live Labels
 
-Last updated: October 30, 2026. All prices in USD.
+Last updated: December 15, 2026. All prices in USD.
 
 ## Free trial
-- Price: $0 for 14 days or your first 3 show days, whichever is longer
+- Price: $0 for 14 days or your first 3 show days, whichever is longer, up to 30 days
 - Limits: none; every feature, unlimited labels
-- No credit card needed to start
+- Start it with your email (we send a 6-digit code); no credit card needed
+- One free trial per seller and per computer
 
 ## Monthly
 - Price: $10/month
