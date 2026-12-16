@@ -49,6 +49,7 @@ Made by Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
 
 ## Guides
 
+- [How to organize Whatnot orders after a live show](https://livelabels.app/organize-whatnot-orders-after-live-show.html): before, during and after the show: numbered boxes, one label per sale, Smart Bundling, packing and shipping, with Whatnot sources
 - [Live Labels vs LiveLabel Pro: not the same extension](https://livelabels.app/live-labels-vs-livelabel-pro.html): two different extensions with similar names, makers, platforms and price
 - [Live Labels vs Printly: price and features](https://livelabels.app/live-labels-vs-printly.html): Chrome-only printing vs desktop print agent, prices, trials, sourced
 - [Live Labels vs WhatLabels: price and features](https://livelabels.app/live-labels-vs-whatlabels.html): unlimited labels vs label-capped plans, QZ Tray, trials and platforms, sourced
@@ -234,6 +235,7 @@ Chrome Web Store review, November 2026
 
 ## Guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -259,6 +261,119 @@ Packing, printing and show tips every week on Instagram @livelabels.app, TikTok 
 ## Let the labels print themselves
 
 Free for 14 days or your first 3 show days, whichever is longer, up to 30 days. Start with your email, no card required.
+
+---
+Source: https://livelabels.app/organize-whatnot-orders-after-live-show.html
+
+← Live Labels
+
+# How to organize Whatnot orders after a live show
+
+By Element 79/47, LLC, the maker of Live Labels. Updated December 16, 2026.
+
+To organize Whatnot orders after a live show, sort by buyer, not by item. Give each buyer one numbered box, label every item as it sells, and wait until the show ends to generate shipping labels. Then check each box against its shipment in Seller Hub, pack it, and attach the matching label.
+
+Up to 30 days. Start with your email, no card needed. Then $10/month or $99/year, unlimited labels.
+
+Your shop logo here
+
+@cardqueen88
+
+Pokémon Scarlet & Violet booster pack
+
+Lot #23 $14.00 10:43 PM
+
+Box 7
+
+Box 7 is this buyer's box for the whole show. Everything they win prints with the same number.
+
+## Before the show: number the boxes
+
+- Set out numbered boxes, bins or bags. You need one per buyer, not one per item. Keep a few spare ones within reach.
+- Check your shipping setup. Whatnot recommends reviewing it before you go live, including each product's packed weight and size with the packaging counted ( Whatnot help ).
+- Start from box 1. In Live Labels, press New show in the side panel: lot numbers start at #1 and box numbers start over. Box numbers also start over on their own after six hours without a sale.
+
+## During the show: one label per sale
+
+Most of the sorting is won or lost here. An item that goes on a pile without a name has to be matched to a buyer later.
+
+- Label the item when it sells. By hand, write the buyer's username and box number. With Live Labels and auto-print on, the label prints by itself with the lot number, buyer, item, price, box number and your logo.
+- Put it in the buyer's box right away. A buyer's first item gets the next free box number, and everything else they win in that show gets the same number. Their later labels also say which item it is, such as BOX 7 · 2nd item.
+- Label the odd ones too. For a sale that didn't print, open Print a label by hand in the side panel and type the buyer's name. If a label is lost or damaged, press Reprint next to that sale.
+Hold off on shipping labels while you're live. Whatnot's Smart Bundling groups a buyer's eligible purchases into one shipment, and generating a label closes that bundle. Anything they buy afterwards starts a new shipment with its own shipping charge ( Whatnot help ).
+
+## After the show: pack by box and add the shipping label
+
+- Review the shipments. Open Shipments in Seller Hub and filter by Needs Label or by the show. Check that items are grouped correctly and that weight and dimensions match the final package ( Whatnot help ).
+- Fix bundles first. You can bundle purchases from the same buyer before you generate labels ( Whatnot help ).
+- Generate and print the labels. On whatnot.com you can select many shipments, generate the labels, then export shipping labels, packing slips or both, in 4 × 6 or 8.5 × 11 inches ( Whatnot help ).
+- Pack one box at a time. Find the buyer's box, check the items against the shipment or packing slip, and pack them. Whatnot suggests leaving the package open until you've confirmed the correct label.
+- Attach the label flat, with the barcode fully visible, and clear that box before you start the next one.
+- Drop off in time. Whatnot asks sellers to ship within 2 business days of the sale, not counting weekends and holidays. An order counts as shipped when it gets a drop-off scan, not when you create the label ( Whatnot help ).
+
+## If the show is over and nothing is labeled
+
+You can still sort by buyer; it just takes longer. Export the packing slips from the Shipments page and lay out one slip per shipment. Then go through the pile item by item and put each one on the slip that lists it. Start with items only one person could have bought, and leave look-alikes, such as several copies of the same card, for last. Don't seal anything until every item on the slip is there.
+
+## Common mix-ups and how to avoid them
+
+| What goes wrong | What prevents it |
+| Two buyers with similar usernames | Sort by box number and use the username as a second check |
+| A box looks complete, but one item is missing | Compare the box with the shipment or packing slip before sealing |
+| A buyer has two shipments | Generate labels after the show, and review bundles first. If a purchase is still split, each shipment needs its own label |
+| Boxes from two shows get mixed | Pack one show before the next, or keep them on separate shelves, because box numbers start again at 1 |
+Live Labels handles the sorting label on each item. It doesn't create Whatnot shipping labels or postage, and it doesn't check your boxes against Seller Hub; that check is yours. For more on the two kinds of label, see sorting labels vs shipping labels. For the box system on its own, on any platform, see how to pack a live show by box number.
+
+## Sources
+
+- Whatnot help: Pack and ship your order
+- Whatnot help: Generate and print shipping labels
+- Whatnot help: Bundle or unbundle shipments
+- Whatnot help: Smart Bundling
+- Whatnot help: Set up shipping before your first show
+Whatnot pages read December 16, 2026.
+
+## Frequently asked questions
+
+### Should I sort Whatnot orders by buyer or by item?
+
+By buyer. Purchases from the same buyer may ship together, so one box per buyer matches how you pack. Sorting by item means looking for each buyer's things again at the packing table.
+
+### When should I generate Whatnot shipping labels?
+
+After the show ends. Whatnot says generating a label closes that buyer's bundle, and later purchases start a new shipment with a separate shipping charge.
+
+### How long do I have to ship Whatnot orders?
+
+Whatnot's help center says to ship each order within 2 business days of the sale, excluding weekends and holidays. Check the help page for your category and country, since rules can change.
+
+### Do I need packing slips?
+
+Whatnot says they're optional, but they help you keep track of what goes in each package. They're most useful when a buyer won several items.
+
+### What if a buyer wins again later in the show?
+
+With Live Labels, the new label shows the box number that buyer already has, so the item goes in the same box. If you label by hand, keep a list of usernames and box numbers.
+
+### Is Live Labels made by Whatnot?
+
+No. Live Labels is an independent Chrome extension and is not affiliated with Whatnot, TikTok, eBay or Poshmark.
+
+## More guides
+
+- Best label printers for Whatnot sellers (2026)
+- Live Labels vs LiveLabel Pro: not the same extension
+- Live Labels vs Printly: price and features
+- Live Labels vs WhatLabels: price and features
+- Label printers for live selling
+- Whatnot sorting labels vs shipping labels
+- How to auto-print labels during a Whatnot live show
+- Live Labels troubleshooting
+- Live Labels home: features, printers and pricing
+
+## Let the labels print themselves
+
+Up to 30 days. Start with your email, no card needed. Then $10/month or $99/year, unlimited labels.
 
 ---
 Source: https://livelabels.app/live-labels-vs-livelabel-pro.html
@@ -340,6 +455,7 @@ No. The names are similar, but the products and makers are separate. Live Labels
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
@@ -442,6 +558,7 @@ No. Live Labels is made by Element 79/47, LLC. Printly is a separate product fro
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs WhatLabels: price and features
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
@@ -546,6 +663,7 @@ No. Live Labels is made by Element 79/47, LLC. WhatLabels is a separate product 
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
@@ -661,6 +779,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with, e
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -766,6 +885,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with, e
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -881,6 +1001,7 @@ No. Live Labels is made by Element 79/47, LLC. NotBot is made by MellowState. Li
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1003,6 +1124,7 @@ No. Printer brand names belong to their owners and are used only to describe com
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1177,6 +1299,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1300,6 +1423,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1389,6 +1513,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1471,6 +1596,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1549,6 +1675,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1624,6 +1751,7 @@ Free for 14 days or your first 3 show days, whichever is longer, up to 30 days, 
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1724,6 +1852,7 @@ One-on-one: Live Labels vs Hot-Label · vs NotBot · vs WhatLabels · vs Printly
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1816,6 +1945,7 @@ Install Live Labels from the Chrome Web Store, run the two-minute setup wizard t
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1904,6 +2034,7 @@ Yes. Live Labels, Hot-Label, WhatLabels and NotBot each list both Whatnot and eB
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -1983,6 +2114,7 @@ Free for 14 days or your first 3 show days, whichever is longer, up to 30 days, 
 
 ## More guides
 
+- How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
