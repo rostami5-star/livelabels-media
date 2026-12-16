@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://live-labels-account.rostami5.workers.dev https://api.polar.sh; base-uri 'none'; form-action 'self'; object-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://account.livelabels.app https://live-labels-account.rostami5.workers.dev https://api.polar.sh; base-uri 'none'; form-action 'self'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Your account | Live Labels</title>
 <meta name="description" content="Sign in to your Live Labels account: your plan, license key, computers and invoices.">
@@ -13,8 +13,9 @@
 <link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0f6e73">
-<link rel="stylesheet" href="account.css?v=1">
-<script src="config.js?v=2"></script>
+<link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="account.css?v=2">
+<script src="config.js?v=3"></script>
 <script src="account.js?v=3" defer></script>
 </head>
 <body>
@@ -52,7 +53,14 @@
         <li><svg><use href="#i-check"/></svg>Every invoice, ready to download</li>
       </ul>
     </div>
-    <img class="auth-label" src="/img/box-label.png" alt="A printed Live Labels sale label with lot number, buyer, item, price and box number" width="600" height="400" loading="lazy">
+    <div class="stage" role="img" aria-label="A Live Labels sale label coming out of a thermal printer: box 7, buyer @cardqueen88, Pokémon Scarlet and Violet booster pack, lot 23, $14.00">
+<div class="printer"><span class="led"></span></div>
+<div class="feed"><div class="label">
+  <p class="l-top"><img src="/img/icon.png?v=2" alt="" width="28" height="28">Your shop logo here</p>
+  <div><p class="l-buyer">@cardqueen88</p><p class="l-item">Pokémon Scarlet &amp; Violet booster pack</p><p class="l-meta"><span>Lot #23</span><span>$14.00</span><span>10:43 PM</span></p></div>
+  <p class="l-box"><span>Box</span><strong>7</strong></p>
+</div></div>
+</div>
   </aside>
 
   <main class="auth-main" id="main">
@@ -147,6 +155,7 @@
       <section data-view="help" hidden></section>
     </main>
   </div>
+  <footer class="app-foot"><div><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/refund.html">Refunds</a><a href="/">livelabels.app</a></div></footer>
 </div>
 
 <div id="loading" class="loading" aria-live="polite"><span class="spinner" aria-hidden="true"></span><span>Loading your account…</span></div>

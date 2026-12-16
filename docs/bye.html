@@ -253,7 +253,7 @@ label.r:hover { color: var(--teal); }
     btn.textContent = 'Sending…';
     const body = { reasons, note, v: q.get('v') || '', d: q.get('d') || '', s: q.get('s') || '', id: q.get('id') || '' };
     try {
-      const res = await fetch('https://live-labels-stats.rostami5.workers.dev/v1/uninstall', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      const res = await fetch('https://stats.livelabels.app/v1/uninstall', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       if (!res.ok) throw new Error(res.status);
       f.style.display = 'none';
       document.getElementById('done').style.display = 'block';
