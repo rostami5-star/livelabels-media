@@ -1,6 +1,6 @@
 # SEO / AI-visibility baseline — Nov 22, 2026
 
-Site: https://rostami5-star.github.io/livelabels-media/ (GitHub Pages, /docs)
+Site: the old GitHub Pages project URL (now https://livelabels.app/, GitHub Pages, /docs)
 
 ## Google Search Console (Oct 31 – Nov 20, 2026)
 - Clicks 1 · Impressions 20 · CTR 5% · Avg position 7.4
@@ -21,4 +21,4 @@ Site: https://rostami5-star.github.io/livelabels-media/ (GitHub Pages, /docs)
 - Titles ≤60 / descriptions ≤160 on all pages (claude-seo page_checks).
 
 ## Known structural issue
-- Project site: crawlers read robots.txt only at rostami5-star.github.io/robots.txt (404). Fix: custom domain or a rostami5-star.github.io user site.
+- Project site: crawlers read robots.txt only at the github.io account root (404). Fix: custom domain (done Dec 6, 2026: livelabels.app).
