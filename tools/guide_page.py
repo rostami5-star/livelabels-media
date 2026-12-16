@@ -53,7 +53,7 @@ def build(slug, title, h1, description, og_title, answer, body_html, faq, date_i
     graph = [
         {"@type": "WebPage", "@id": url + "#page", "url": url, "name": og_title, "description": description,
          "dateModified": date_iso, "isPartOf": {"@id": SITE + "#website"}, "about": {"@id": SITE + "#app"},
-         "author": {"@type": "Person", "@id": SITE + "#founder", "name": "Amir Rostami"},
+         "author": {"@id": SITE + "#org"},
          "publisher": {"@id": SITE + "#org"}, "image": SITE + "img/marquee.png"},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Live Labels", "item": SITE},
@@ -93,7 +93,7 @@ def build(slug, title, h1, description, og_title, answer, body_html, faq, date_i
 <div class="hero-copy">
 <p class="crumb"><a href="./">← Live Labels</a></p>
 <h1>{html.escape(h1, quote=False)}</h1>
-<p class="small byline">By Amir Rostami, a Whatnot and eBay seller and the maker of Live Labels. Updated {date_text}.</p>
+<p class="small byline">By Element 79/47, LLC, the maker of Live Labels. Updated {date_text}.</p>
 <p class="lead">{answer}</p>
 <div class="cta-row"><a class="btn btn-mint" href="{store}">{CTA_BUTTON}</a></div>
 <p class="small">{CTA_NOTE}</p>
