@@ -4,6 +4,13 @@ window.LL_ACCOUNT = {
   // Empty = not deployed yet: the page sends customers to Polar's portal instead.
   api: 'https://account.livelabels.app',
   polarApi: 'https://api.polar.sh',
+  // Polar API version to ask for (Polar-Version header), by day: 2026-10 until
+  // Polar's January 11, 2027 switch, then 2027-01. The same list as
+  // live-label-printer/lib/polar-version.js in btc-arb: change both together.
+  polarVersions: [
+    { version: '2026-10', from: 0 },
+    { version: '2027-01', from: Date.UTC(2027, 0, 12) },
+  ],
   orgId: '04fd2898-9fc5-461d-baac-1b0e2321b375',
   portalUrl: 'https://polar.sh/element7947/portal',
   plans: {

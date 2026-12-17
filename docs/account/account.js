@@ -57,15 +57,28 @@
     return refreshing;
   }
 
+  // The Polar API version for today (config.js → polarVersions). Without the
+  // header Polar answers with its Current version, which changes every quarter.
+  const polarVersion = () => (C.polarVersions || []).filter((v) => Date.now() >= v.from).at(-1)?.version || '';
+
   async function polar(method, path, body, { auth = true, retry = true } = {}) {
     const headers = { Accept: 'application/json' };
     if (body) headers['Content-Type'] = 'application/json';
     if (auth) headers.Authorization = `Bearer ${await token()}`;
+    const version = polarVersion();
+    const send = (h) => fetch(C.polarApi + path, { method, headers: h, body: body ? JSON.stringify(body) : undefined });
     let res;
     try {
-      res = await fetch(C.polarApi + path, { method, headers, body: body ? JSON.stringify(body) : undefined });
+      res = await send(version ? { ...headers, 'Polar-Version': version } : headers);
     } catch {
-      throw new Error("Can't reach the billing server right now. Check your internet connection.");
+      // If the browser refused the version header (CORS), the account still has
+      // to open: ask once more without it.
+      try {
+        if (!version) throw new Error();
+        res = await send(headers);
+      } catch {
+        throw new Error("Can't reach the billing server right now. Check your internet connection.");
+      }
     }
     if (res.status === 401 && auth && retry) {
       await token({ force: true });
