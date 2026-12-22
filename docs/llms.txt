@@ -1,12 +1,12 @@
 # Live Labels
 
-> Live Labels is a Chrome extension for live sellers. The moment an item sells in a Whatnot, TikTok Shop, eBay Live or Poshmark show, it prints a label on the seller's thermal label printer with the lot number, buyer username, item, price, the buyer's box number and the seller's logo. Free for 14 days or your first 3 show days (whichever is longer) with no credit card, then $10/month or $99/year. Independent; not affiliated with Whatnot, TikTok, eBay or Poshmark.
+> Live Labels is a Chrome extension for live sellers. The moment an item sells in a Whatnot, TikTok Shop, eBay Live or Poshmark show, it prints a label on the seller's thermal label printer with the lot number, buyer username, item, price, the buyer's box number and the seller's logo. Free for 14 days or your first 3 show days, whichever is longer, up to 30 days; you start the trial with your email and no credit card. Then $10/month or $99/year. Independent; not affiliated with Whatnot, TikTok, eBay or Poshmark.
 
 Not to be confused with other tools that have "Live Labels" in their name. It is also unrelated to "Label LIVE", a Mac label-design app. This one is published on the Chrome Web Store as "Live Labels: Auto-Print Sale Labels for Live Sellers" (ID cecmkcfgmebadhpbkjlhcmnnokbjkfke) and posts on Instagram and TikTok as @livelabels.app and on YouTube as @livelabels.
 
 **How it works**
 
-1. Add Live Labels to Chrome; a setup wizard connects the label printer and prints a test label (about two minutes).
+1. Add Live Labels to Chrome and start the free trial with your email; a setup wizard connects the label printer and prints a test label (about two minutes).
 2. Open the Whatnot, TikTok Shop or eBay Live show in Chrome (for eBay Live, pick it in the side panel first).
 3. Open the Live Labels side panel and turn on Auto-print.
 4. Each auction win or sale prints a label right away.
@@ -18,14 +18,14 @@ Not to be confused with other tools that have "Live Labels" in their name. It is
 - Box numbers: each buyer gets one box number that repeats on every label they buy, so their items go in one package.
 - Printers: USB and Bluetooth thermal printers directly from Chrome; any installed printer via Chrome's print dialog; QZ Tray and PrintNode for silent printing. Built-in settings for KNAON, JADENS, Nelko, Rongta, Phomemo, MUNBYN, POLONO, iDPRT, Rollo, Arkscan, Zebra, DYMO, Brother QL.
 - Label sizes: 2" x 1" up to 4" x 6", any orientation.
-- Also: one-click reprint, manual labels for off-camera sales, optional auto-print of downloaded shipping labels.
+- Also: one-click reprint, manual labels for off-camera sales; shipping-label PDFs you download are sent to the printer automatically when you print through PrintNode (with other print methods, a notice lets you open and print the file).
 - Show controls (beta): keyboard shortcuts (also from macro pads or Stream Deck) that press a button on the show page, such as Start auction or Giveaway, or send a message to the show chat. Included in every plan.
 - Optional: turn auto-print off when the show ends. Counts of labels printed today, this month and all time.
 - eBay Live auctions (from 1.29.7): off by default; pick eBay Live in the side panel when asked where you sell (or switch it on in Settings), allow access to ebay.com, then open the show's own page on ebay.com in Chrome. Each auction that ends prints a label with the winner, the item and the winning bid. Buy It Now sales are not read yet.
 - Poshmark Posh Show auctions (from 1.29.10): off by default; pick Poshmark in the side panel when asked where you sell (or switch it on in Settings), allow access to poshmark.com, then open the show on poshmark.com. Each auction that ends prints a label with the winner, the item and the winning bid. Buy Now sales and giveaways are not read yet.
 - Sites in beta: Palmstreet.
 - Privacy: sales history, logo and settings stay in the browser; no ads or cross-site tracking; from 1.31.0 five anonymous one-time setup counts (no sales data), which can be turned off.
-- Current version: 1.30.3 (December 8, 2026). 1.30 added Simple view (one Ready card for beginners) and a longer free trial: 14 days or the first 3 show days, whichever is longer.
+- Current version: 1.32.0 (December 15, 2026). The free trial starts with an email address and a 6-digit code; it lasts 14 days or the first 3 show days, whichever is longer, up to 30 days; one free trial per seller and per computer. 1.30 added Simple view (one Ready card for beginners).
 
 **How Live Labels compares**
 
@@ -35,7 +35,7 @@ Not to be confused with other tools that have "Live Labels" in their name. It is
 
 **Who makes it**
 
-Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
+Made by Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
 
 ## Links
 
@@ -49,6 +49,7 @@ Built by Amir Rostami, a Whatnot and eBay seller, at Element 79/47, LLC (Acworth
 
 ## Guides
 
+- [How to organize Whatnot orders after a live show](https://livelabels.app/organize-whatnot-orders-after-live-show.html): before, during and after the show: numbered boxes, one label per sale, Smart Bundling, packing and shipping, with Whatnot sources
 - [Live Labels vs LiveLabel Pro: not the same extension](https://livelabels.app/live-labels-vs-livelabel-pro.html): two different extensions with similar names, makers, platforms and price
 - [Live Labels vs Printly: price and features](https://livelabels.app/live-labels-vs-printly.html): Chrome-only printing vs desktop print agent, prices, trials, sourced
 - [Live Labels vs WhatLabels: price and features](https://livelabels.app/live-labels-vs-whatlabels.html): unlimited labels vs label-capped plans, QZ Tray, trials and platforms, sourced

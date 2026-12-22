@@ -81,7 +81,7 @@ body = '''
 </ul>
 
 <h2>Still stuck?</h2>
-<p>Email <a href="mailto:info@element7947.com">info@element7947.com</a>. Include which site you sell on, your printer, and any line under “Not printed?” (copy the text). Amir, who makes Live Labels and sells on Whatnot and eBay himself, answers support emails.</p>
+<p>Email <a href="mailto:info@element7947.com">info@element7947.com</a>. Include which site you sell on, your printer, and any line under “Not printed?” (copy the text). Element 79/47, LLC, the maker of Live Labels, answers support emails.</p>
 '''
 faq = [
  ("Why did Live Labels stop printing in the middle of my show?", "Check the side panel header first: if it says Auto-print OFF, switch it on (Alt+Shift+L). Then look under “Not printed?” for sales that weren't recognized, and press Print on each. If the free trial has ended, labels stop until you subscribe, but sales are still recorded."),

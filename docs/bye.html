@@ -8,31 +8,218 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root { --bg: #f5fbfa; --card: #fff; --text: #0b2f33; --muted: #4f6b6e; --teal: #0f6e73; --fuchsia: #e0218a; --line: #d6e9e7; color-scheme: light dark; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #071c1f; --card: #0d2a2e; --text: #e8f6f4; --muted: #9dbcbc; --teal: #5fd4c4; --line: #1d4448; } }
+@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/inter-latin-var.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/space-grotesk-latin-500.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/space-grotesk-latin-700.woff2) format("woff2"); }
+:root { --bg: #f5fbfa; --card: #fff; --tint: #eaf6f4; --text: #0b2f33; --muted: #4f6b6e; --teal: #0f6e73; --teal-d: #0b5559; --mint: #6fe3c1; --fuchsia: #e0218a; --line: #d6e9e7; --ink: #071c1f; --ink2: #0d2a2e; --ink-line: #1d4448; --ink-text: #e8f6f4; --ink-muted: #9dbcbc; --kraft: #c89b62; --kraft-d: #a97c46; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #071c1f; --card: #0d2a2e; --tint: #0a2326; --text: #e8f6f4; --muted: #9dbcbc; --line: #1d4448; --teal: #5fd4c4; --teal-d: #6fe3c1; } }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 620px; margin: 0 auto; padding: 32px 16px 56px; }
-h1 { font-size: 30px; line-height: 1.2; margin: 8px 0 8px; }
-p.lead { color: var(--muted); margin: 0 0 20px; }
-form { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
-label.r { display: flex; gap: 10px; align-items: flex-start; padding: 9px 4px; border-bottom: 1px solid var(--line); cursor: pointer; }
-label.r:last-of-type { border-bottom: 0; }
-input[type=checkbox] { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--teal); flex: none; }
-textarea { width: 100%; min-height: 90px; margin-top: 12px; padding: 10px; font: inherit; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
-button { margin-top: 14px; background: var(--fuchsia); color: #fff; border: 0; border-radius: 12px; padding: 13px 22px; font: inherit; font-weight: 700; cursor: pointer; }
-button:disabled { opacity: .6; cursor: default; }
-.small { font-size: 14px; color: var(--muted); }
-#done { display: none; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, .price, .brand span, .foot-name { font-family: "Space Grotesk", Inter, sans-serif; letter-spacing: -0.01em; }
+h2 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.2; margin: 0 0 18px; }
+h3 { font-size: 19px; margin: 0 0 6px; }
 a { color: var(--teal); }
+img, video { max-width: 100%; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 72px 24px; }
+.narrow { max-width: 860px; }
+.tint { background: var(--tint); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.small { font-size: 14px; color: var(--muted); }
+.muted { color: var(--muted); }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--card); padding: 8px 12px; z-index: 50; }
+.skip:focus { left: 8px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 15px; }
+.btn-teal { background: var(--teal); color: #fff; }
+.btn-teal:hover { background: var(--teal-d); color: #fff; }
+.btn-ghost { color: var(--text); border: 1px solid var(--line); }
+.btn-outline { color: var(--teal); border: 1px solid var(--teal); }
+.btn-mint { background: var(--mint); color: #071c1f; font-weight: 700; padding: 14px 22px; }
+.btn-mint:hover { background: #8ff0d3; color: #071c1f; }
+.btn-outline-light { color: var(--ink-text); border: 1px solid #5fd4c4; padding: 14px 22px; }
+.btn-outline-light:hover { color: #fff; }
+header.site { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 12px; padding-bottom: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 20px; }
+.brand img { border-radius: 8px; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; }
+.nav a { color: var(--text); text-decoration: none; padding: 8px 0; white-space: nowrap; }
+.nav .nav-login { display: none; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 6px; }
+.hero a:focus-visible, .site-foot a:focus-visible, .plan-best a:focus-visible { outline-color: var(--mint); }
+.nav a:hover { color: var(--teal); }
+.actions { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.langs { font-size: 14px; color: var(--muted); }
+.langs a { color: var(--muted); text-decoration: none; }
+@media (max-width: 900px) { .nav { order: 3; width: 100%; overflow-x: auto; flex-wrap: nowrap; gap: 18px; font-size: 14px; scrollbar-width: none; } .nav::-webkit-scrollbar { display: none; } .nav a { padding: 12px 0; } .nav { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; } .langs { display: none; } .bar { padding-top: 10px; padding-bottom: 6px; gap: 6px 16px; } }
+@media (max-width: 600px) { .actions .btn-ghost { display: none; } .nav .nav-login { display: inline; } .brand { font-size: 18px; min-height: 44px; } .brand img { width: 30px; height: 30px; } .actions .btn { min-height: 40px; padding: 8px 14px; } }
+.hero { background: var(--ink); color: var(--ink-text); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 48px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; padding-top: 32px; padding-bottom: 48px; } .hero .lead { font-size: 17px; } }
+/* The h1 keeps the keyword wording the SEO work relies on; the big slogan above it is display text */
+.hero .slogan { font: 700 clamp(32px, 5vw, 58px)/1.04 "Space Grotesk", Inter, sans-serif; letter-spacing: -0.025em; margin: 0 0 16px; max-width: 13ch; color: var(--ink-text); }
+.hero h1.platforms { margin: 0 0 18px; color: var(--mint); font: 600 17px/1.45 Inter, sans-serif; letter-spacing: 0; }
+.hero .lead { font-size: 18px; color: var(--ink-muted); margin: 0 0 26px; max-width: 34em; }
+/* The printed label: the one bold element, used in the hero and the anatomy section */
+.stage { max-width: 400px; margin: 0 auto; }
+.printer { position: relative; height: 58px; background: linear-gradient(#eef3f2, #cfd8d7); border-radius: 16px 16px 8px 8px; box-shadow: 0 10px 24px -8px rgba(0,0,0,.6); }
+.printer::after { content: ""; position: absolute; left: 34px; right: 34px; bottom: 9px; height: 7px; border-radius: 4px; background: #1d2526; }
+.led { position: absolute; right: 18px; top: 14px; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 8px var(--mint); }
+.feed { margin: -12px 22px 0; padding: 0 22px 30px; background: var(--kraft) repeating-linear-gradient(90deg, rgba(0,0,0,.035) 0 2px, transparent 2px 9px); border-radius: 0 0 14px 14px; overflow: hidden; box-shadow: inset 0 14px 12px -10px rgba(0,0,0,.45); }
+.feed .label { animation: feed 1.5s steps(18, end) .5s both; }
+@keyframes feed { from { transform: translateY(-104%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .feed .label { animation: none; } }
+.label { background: #fff; color: #000; border-radius: 0 0 6px 6px; padding: 16px 16px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; text-align: left; font-family: Arial, Helvetica, sans-serif; /* same font the extension prints with */ box-shadow: 0 14px 22px -12px rgba(60,35,10,.55); }
+.label p { margin: 0; }
+.l-top { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; border-bottom: 2px solid #000; padding-bottom: 9px; margin-bottom: 10px; font-weight: 700; font-size: 13px; }
+.l-top img { filter: grayscale(1) contrast(1.5); border-radius: 6px; }
+.l-buyer { font: 700 clamp(18px, 4.6vw, 21px)/1.15 Arial, Helvetica, sans-serif; overflow-wrap: break-word; }
+@media (max-width: 420px) { .feed { margin: -12px 10px 0; padding: 0 12px 24px; } .l-box { min-width: 62px; padding: 6px 8px; } .l-box strong { font-size: 38px; } }
+.l-item { font-size: 14px; line-height: 1.35; margin: 4px 0 10px !important; }
+.l-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.l-box { background: #000; color: #fff; border-radius: 4px; padding: 6px 12px 8px; text-align: center; align-self: start; min-width: 74px; }
+.l-box span { display: block; font-size: 12px; font-weight: 600; }
+.l-box strong { display: block; font: 700 46px/1 Arial, Helvetica, sans-serif; }
+.stage-note { margin: 16px auto 0; max-width: 360px; text-align: center; font-size: 14px; color: var(--ink-muted); }
+.note { padding: 18px 0; border-bottom: 1px solid var(--line); background: var(--card); }
+.note p { margin: 0; max-width: 860px; }
+.how { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 56px; align-items: center; }
+.how .steps { grid-template-columns: 1fr; }
+.how .steps li { position: relative; padding: 18px 20px 18px 72px; }
+.how .steps li::before { position: absolute; left: 20px; top: 18px; margin: 0; }
+.anatomy { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+.anatomy-stage { background: var(--kraft) repeating-linear-gradient(90deg, rgba(0,0,0,.035) 0 2px, transparent 2px 9px); border-radius: 18px; padding: 56px 36px; }
+.anatomy-stage .label { max-width: 380px; margin: 0 auto; border-radius: 6px; transform: rotate(-2deg); }
+.parts { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; margin: 0; }
+.parts dt { font: 700 19px/1.3 "Space Grotesk", sans-serif; margin-bottom: 4px; }
+.parts dd { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 860px) { .how, .anatomy { grid-template-columns: 1fr; gap: 32px; } .parts { grid-template-columns: 1fr; gap: 18px; } .anatomy-stage { padding: 40px 20px; } }
+.hero .lead strong { color: var(--ink-text); }
+.hero .small, .hero .small strong { color: var(--ink-muted); }
+.hero a:not(.btn) { color: var(--mint); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+.stars { color: #f5a623; letter-spacing: 2px; }
+.hero-media { margin: 0; text-align: center; }
+video.reel { width: 100%; max-width: 300px; height: auto; aspect-ratio: 9 / 16; border-radius: 18px; display: block; margin: 0 auto 10px; background: #000; border: 1px solid var(--ink-line); }
+figcaption { font-size: 14px; color: var(--muted); }
+.hero figcaption { color: var(--ink-muted); }
+.band { padding: 40px 0 8px; }
+.band img.wide { width: 100%; height: auto; border-radius: 18px; display: block; margin: 0 0 16px; border: 1px solid var(--line); }
+.band .small { max-width: 760px; }
+img.wide { width: 100%; height: auto; border-radius: 16px; display: block; margin-top: 24px; border: 1px solid var(--line); }
+.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+.steps li::before { content: counter(s); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 700; margin-bottom: 12px; font-family: "Space Grotesk", sans-serif; }
+.split { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr); gap: 40px; align-items: center; }
+#printers.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+#printers img.wide { margin-top: 0; }
+@media (max-width: 860px) { .split, #printers.split { grid-template-columns: minmax(0, 1fr); } }
+.side-video { margin: 0; text-align: center; }
+.table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 14px; }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 14px; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+.checks { list-style: none; padding: 0; margin: 0; columns: 2 320px; column-gap: 40px; }
+.checks li { break-inside: avoid; position: relative; padding: 0 0 12px 30px; }
+.checks li::before { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 9px; border-left: 3px solid var(--teal); border-bottom: 3px solid var(--teal); transform: rotate(-45deg); }
+.sub { color: var(--muted); margin: -8px 0 24px; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-bottom: 18px; }
+.plan { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 6px; }
+.plan p { margin: 0; }
+.plan .btn { margin-top: auto; }
+.plan .muted { margin-bottom: 16px; font-size: 15px; }
+.price { font-size: 42px; font-weight: 700; line-height: 1.1; margin: 4px 0 6px !important; }
+.price span { font-size: 16px; font-weight: 500; color: var(--muted); margin-left: 4px; font-family: Inter, sans-serif; }
+.plan-best { background: var(--ink); color: var(--ink-text); border-color: var(--ink); }
+.plan-best .muted, .plan-best .price span { color: var(--ink-muted); }
+.badge { align-self: flex-start; background: #c51b78; color: #fff; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 6px; }
+.faq details { border-bottom: 1px solid var(--line); padding: 4px 0; }
+.faq summary { cursor: pointer; list-style: none; padding: 14px 32px 14px 0; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 10px; font-size: 24px; color: var(--teal); }
+.faq details[open] summary::after { content: "–"; }
+.faq summary h3 { display: inline; font-size: 18px; margin: 0; }
+.faq details p { margin: 0 0 16px; color: var(--muted); }
+.quote { margin: 20px 0 0; }
+.quote p { margin: 0 0 6px; }
+.guides { list-style: none; padding: 0; margin: 0 0 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; }
+.guides a { display: block; height: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; text-decoration: none; font-weight: 500; }
+.guides a:hover { border-color: var(--teal); }
+.final-cta { background: var(--ink); color: var(--ink-text); text-align: center; padding: 64px 0; }
+.final-cta p { color: var(--ink-muted); margin: 0 0 22px; }
+.site-foot { background: var(--ink); color: var(--ink-muted); border-top: 1px solid var(--ink-line); padding: 48px 0 32px; font-size: 14px; }
+.site-foot a { color: var(--ink-muted); display: block; padding: 4px 0; text-decoration: none; }
+.site-foot a:hover { color: var(--ink-text); }
+.foot-grid { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 28px; }
+@media (max-width: 860px) { .foot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .site-foot a { padding: 12px 0; } }
+.foot-brand a { display: inline; }
+.foot-name { color: var(--ink-text); font-weight: 700; font-size: 18px; margin: 0 0 8px; }
+.foot-h { color: var(--ink-text); font-weight: 600; margin: 0 0 6px; }
+.foot-note { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--ink-line); color: var(--ink-muted); }
+/* Dark mode: dark text on the light teal button and step numbers */
+@media (prefers-color-scheme: dark) { .steps li::before, .btn-teal { color: #071c1f; } }
+/* Policy pages: quiet header, contents list beside the text */
+.policy-top { background: var(--ink); color: var(--ink-text); padding: 48px 0 44px; }
+.policy-top .crumb { margin: 0 0 14px; font-size: 15px; }
+.policy-top a { color: var(--mint); }
+.policy-top a:focus-visible { outline-color: var(--mint); }
+.policy-top h1 { font: 700 clamp(29px, 4vw, 44px)/1.12 "Space Grotesk", Inter, sans-serif; letter-spacing: -0.02em; margin: 0 0 12px; max-width: 22ch; text-wrap: balance; }
+.policy-top p { margin: 0; color: var(--ink-muted); }
+.policy-top em { font-style: normal; }
+.policy { display: grid; grid-template-columns: 250px minmax(0, 700px); gap: 64px; padding-top: 56px; padding-bottom: 80px; }
+.toc { position: sticky; top: 92px; align-self: start; max-height: calc(100vh - 110px); overflow-y: auto; font-size: 15px; }
+.toc summary { font-weight: 600; padding: 6px 0; cursor: pointer; }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li a { display: block; padding: 6px 0; line-height: 1.4; color: var(--muted); text-decoration: none; }
+.toc li a:hover { color: var(--teal); text-decoration: underline; }
+.policy-text { overflow-wrap: break-word; }
+.policy-text h2 { font-size: 24px; margin: 44px 0 12px; }
+.policy-text > h2:first-child { margin-top: 0; }
+.policy-text p { margin: 0 0 16px; }
+.policy-text ul, .policy-text ol { margin: 0 0 16px; padding-left: 22px; }
+.policy-text li { margin: 0 0 12px; padding-left: 4px; }
+.policy-text li::marker { color: var(--teal); font-weight: 600; }
+@media (max-width: 900px) { .policy { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 28px; padding-bottom: 56px; } .toc { position: static; max-height: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px 18px; } .toc li a { padding: 10px 0; } .policy-top { padding: 32px 0; } }
+/* Uninstall page */
+.bye { max-width: 688px; padding-top: 40px; padding-bottom: 80px; }
+#f, #done { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; }
+#done { display: none; }
+#done h2 { font-size: 26px; }
+#done p { margin: 0; }
+label.r { display: flex; gap: 12px; align-items: flex-start; padding: 12px 4px; border-bottom: 1px solid var(--line); cursor: pointer; }
+label.r:hover { color: var(--teal); }
+#f input[type=checkbox] { width: 20px; height: 20px; margin: 3px 0 0; accent-color: var(--teal); flex: none; }
+#f textarea { display: block; width: 100%; min-height: 100px; margin: 18px 0; padding: 12px 14px; font: inherit; border-radius: 12px; border: 1px solid var(--muted); background: var(--bg); color: var(--text); }
+#f textarea::placeholder { color: var(--muted); opacity: 1; }
+#f button { border: 0; font: 700 16px/1.4 Inter, sans-serif; cursor: pointer; }
+#f button:disabled { opacity: .6; cursor: default; }
+#f input:focus-visible, #f textarea:focus-visible, #f button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+#f .small { margin: 16px 0 0; }
 </style>
 </head>
 <body>
-<main>
-<p><a href="/">← Live Labels</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="./"><img src="img/icon.png?v=2" alt="" width="36" height="36"><span>Live Labels</span></a>
+<nav class="nav" aria-label="Main">
+<a href="./#how">How it works</a><a href="./#platforms">Platforms</a><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#faq">FAQ</a><a href="live-labels-alternatives.html">Compare</a><a class="nav-login" href="account/">Log in</a>
+</nav>
+<div class="actions"><span class="langs"><a href="es/" hreflang="es" lang="es">ES</a> · <a href="de/" hreflang="de" lang="de">DE</a></span><a class="btn btn-ghost" href="account/">Log in</a><a class="btn btn-teal" href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site">Add to Chrome</a></div>
+</div>
+</header>
+<main id="main">
+<div class="policy-top"><div class="wrap" style="max-width:688px">
+<p class="crumb"><a href="/">← Live Labels</a></p>
 <h1>Sorry to see you go</h1>
-<p class="lead">Live Labels has been removed. What didn't work? One click helps me fix it for the next seller. Amir, a Whatnot and eBay seller who makes Live Labels</p>
+<p>Live Labels has been removed. What didn't work? One click helps us fix it for the next seller. Element 79/47, LLC, the maker of Live Labels</p>
+</div></div>
+<div class="wrap bye">
 <form id="f">
   <label class="r"><input type="checkbox" name="r" value="not_printing"> Labels didn't print at all</label>
   <label class="r"><input type="checkbox" name="r" value="missed_sales"> Some sales were missed or printed late</label>
@@ -42,13 +229,14 @@ a { color: var(--teal); }
   <label class="r"><input type="checkbox" name="r" value="switched_tool"> I'm using another tool</label>
   <label class="r"><input type="checkbox" name="r" value="not_needed"> I don't need it right now</label>
   <label class="r"><input type="checkbox" name="r" value="other"> Something else</label>
-  <textarea id="note" maxlength="600" placeholder="Anything else? Which site you sell on, your printer, what happened… (optional)"></textarea>
-  <button id="send" type="submit">Send</button>
+  <textarea id="note" aria-label="Anything else?" maxlength="600" placeholder="Anything else? Which site you sell on, your printer, what happened… (optional)"></textarea>
+  <button class="btn btn-teal" id="send" type="submit">Send</button>
   <p class="small">Optional and anonymous: no name or email needed. Want a reply? Write to <a href="mailto:info@element7947.com">info@element7947.com</a>. <a href="/privacy.html">Privacy policy</a></p>
 </form>
 <div id="done">
   <h2>Thank you</h2>
   <p>Got it. If it was a printing problem, the <a href="/troubleshooting.html">troubleshooting guide</a> may help, and you can always <a href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke">add Live Labels again</a>; your free trial picks up where it left off.</p>
+</div>
 </div>
 </main>
 <script>
@@ -65,7 +253,7 @@ a { color: var(--teal); }
     btn.textContent = 'Sending…';
     const body = { reasons, note, v: q.get('v') || '', d: q.get('d') || '', s: q.get('s') || '', id: q.get('id') || '' };
     try {
-      const res = await fetch('https://live-labels-stats.rostami5.workers.dev/v1/uninstall', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      const res = await fetch('https://stats.livelabels.app/v1/uninstall', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       if (!res.ok) throw new Error(res.status);
       f.style.display = 'none';
       document.getElementById('done').style.display = 'block';
@@ -76,5 +264,15 @@ a { color: var(--teal); }
   });
 })();
 </script>
+<footer class="site-foot">
+<div class="wrap foot-grid">
+<div class="foot-brand"><p class="foot-name">Live Labels</p><p>Made by Element 79/47, LLC in Acworth, Georgia. <a href="mailto:info@element7947.com">info@element7947.com</a></p></div>
+<div><p class="foot-h">Product</p><a href="./#pricing">Pricing</a><a href="live-labels-alternatives.html">Compare tools</a><a href="best-label-printers-for-whatnot.html">Label printers</a><a href="https://chromewebstore.google.com/detail/cecmkcfgmebadhpbkjlhcmnnokbjkfke?utm_source=website&amp;utm_medium=cta&amp;utm_campaign=site">Chrome Web Store</a></div>
+<div><p class="foot-h">Help</p><a href="troubleshooting.html">Troubleshooting</a><a href="account/">Your account</a><a href="mailto:info@element7947.com">Contact</a></div>
+<div><p class="foot-h">Legal</p><a href="terms.html">Terms of Service</a><a href="refund.html">Refund and cancellation</a><a href="privacy.html">Privacy policy</a></div>
+<div><p class="foot-h">More</p><a href="es/" hreflang="es" lang="es">Español</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="llms.txt">llms.txt</a><a href="pricing.md">pricing.md</a></div>
+</div>
+<div class="wrap foot-note small">Live Labels, version 1.31.0. Last updated December 15, 2026. Not affiliated with Whatnot, TikTok, eBay or Poshmark. Printer brand names are trademarks of their owners and are used only to describe compatibility.</div>
+</footer>
 </body>
 </html>
