@@ -1,6 +1,6 @@
 """Add a new English page to the homepage Guides list, every English guide's "More guides" list,
 sitemap.xml, sitemap.txt and llms.txt; then rebuild llms-full.txt.
-Usage: python3 tools/link_page.py <slug.html> "<link text>" "<llms note>"
+Usage: python3 tools/link_page.py <slug.html> "<link text>" "<llms note>" ["<homepage guide group>"]
 Matches the Dec 15, 2026 design (<ul class="guides">) and the older one, and stops with an error
 instead of silently skipping when a list can't be found."""
 import sys, re, glob, subprocess, datetime
@@ -16,11 +16,19 @@ def add_first(s, heading):
     t, n = pat.subn(lambda m: m.group(1) + li, s, count=1)
     return t, n == 1
 
-# homepage: first item of the Guides list
+# homepage: first item of the Guides list. Since the homepage polish (grouped guides), the Guides
+# section holds several <h3>group</h3><ul class="guides"> lists: the page goes into the group named
+# by the optional 4th argument, or the first group after <h2>Guides</h2>.
+group = sys.argv[4] if len(sys.argv) > 4 else None
 p = D / 'index.html'; s = p.read_text(encoding='utf-8')
 if f'href="{slug}"' not in s:
     s, ok = add_first(s, 'Guides')
-    if not ok: sys.exit('link_page: no Guides list found on the homepage')
+    if not ok:
+        h3 = re.escape(group) if group else r'[^<]+'
+        pat = re.compile(r'(<h2>Guides</h2>.*?<h3>' + h3 + r'</h3>\s*<ul class="guides">)', re.S)
+        s, n = pat.subn(lambda m: m.group(1) + li, s, count=1)
+        ok = n == 1
+    if not ok: sys.exit(f'link_page: no Guides list{" for group " + group if group else ""} found on the homepage')
     p.write_text(s, encoding='utf-8')
 print('homepage: linked')
 

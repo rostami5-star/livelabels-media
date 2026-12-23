@@ -49,6 +49,7 @@ Made by Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
 
 ## Guides
 
+- [How to sell on eBay Live: a beginner's guide](https://livelabels.app/how-to-sell-on-ebay-live.html): Who can sell on eBay Live, how to apply, fees, first-show setup, and labeling and packing auction sales.
 - [How to organize Whatnot orders after a live show](https://livelabels.app/organize-whatnot-orders-after-live-show.html): before, during and after the show: numbered boxes, one label per sale, Smart Bundling, packing and shipping, with Whatnot sources
 - [Live Labels vs LiveLabel Pro: not the same extension](https://livelabels.app/live-labels-vs-livelabel-pro.html): two different extensions with similar names, makers, platforms and price
 - [Live Labels vs Printly: price and features](https://livelabels.app/live-labels-vs-printly.html): Chrome-only printing vs desktop print agent, prices, trials, sourced
@@ -84,7 +85,7 @@ Every sale in your live show prints its own label
 
 Live Labels is a Chrome extension for live sellers. The moment an item sells, your thermal printer prints the lot number, the buyer, the item, the price, the buyer's box number and your shop logo. No typing, no sticky notes, no sorting out who bought what after the show.
 
-★★★★★ Rated 5.0 on the Chrome Web Store.
+Free for 14 days or your first 3 show days, whichever is longer, up to 30 days. Start with your email, no card. Then $10/month or $99/year.
 
 Your shop logo here
 
@@ -233,22 +234,33 @@ Live Labels is made by Element 79/47, LLC in Acworth, Georgia, for live sellers 
 
 Chrome Web Store review, November 2026
 
+Rated 5.0 on the Chrome Web Store.
+
 ## Guides
 
+### Run and pack your show
+
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
-- Live Labels vs LiveLabel Pro: not the same extension
-- Live Labels vs Printly: price and features
-- Live Labels vs WhatLabels: price and features
-- Best label printers for Whatnot sellers (2026)
 - Whatnot sorting labels vs shipping labels: what each one does
-- Live Labels vs NotBot: price and features
-- Label printers for live selling: which ones work and how to connect them
-- Live Labels troubleshooting: labels not printing and other fixes
 - How to auto-print labels during a Whatnot live show
 - Auto-print sale labels for TikTok Shop LIVE
 - Print a label for every eBay Live auction
 - Print labels for Poshmark Posh Show auctions
 - How to pack a live show by box number
+
+### Printers and setup
+
+- Best label printers for Whatnot sellers (2026)
+- Label printers for live selling: which ones work and how to connect them
+- Live Labels troubleshooting: labels not printing and other fixes
+
+### Compare tools
+
+- Live Labels vs LiveLabel Pro: not the same extension
+- Live Labels vs Printly: price and features
+- Live Labels vs WhatLabels: price and features
+- Live Labels vs NotBot: price and features
 - Live Labels vs Hot-Label, NotBot, WhatLabels and BundleLive
 - Live Labels vs Hot-Label
 - Label printing tools for eBay Live sellers
@@ -261,6 +273,119 @@ Packing, printing and show tips every week on Instagram @livelabels.app, TikTok 
 ## Let the labels print themselves
 
 Free for 14 days or your first 3 show days, whichever is longer, up to 30 days. Start with your email, no card required.
+
+---
+Source: https://livelabels.app/how-to-sell-on-ebay-live.html
+
+← Live Labels
+
+# How to sell on eBay Live: a beginner's guide
+
+By Element 79/47, LLC, the maker of Live Labels. Updated December 23, 2026.
+
+To sell on eBay Live you need an eligible eBay business selling account in good standing and items in a category eBay Live supports. Check your eligibility on eBay's Live seller page: you either get access to Live Studio or join a waitlist. In Live Studio you schedule an event, add listings, and go live.
+
+Up to 30 days. Start with your email, no card needed. Then $10/month or $99/year, unlimited labels.
+
+Your shop logo here
+
+@cardqueen88
+
+Pokémon Scarlet & Violet booster pack
+
+Lot #23 $14.00 10:43 PM
+
+Box 7
+
+Box 7 is this buyer's box for the whole show. Everything they win prints with the same number.
+
+## How eBay Live works and how to apply
+
+eBay Live is eBay's livestream shopping. Sellers show items on camera and buyers bid or buy while they watch. According to eBay's FAQ, a show can run live auctions, with an optional extended timer, and Buy It Now listings. A bid in the last 5 seconds of an auction adds 5 seconds, and the winning bidder is charged for the item and shipping automatically ( eBay Live FAQ ).
+
+Who can sell. eBay opens eBay Live to eligible professional sellers with a business selling account in the US, UK, Canada, Germany, France and Italy, and to sellers with a Pro subscription in Australia. Registered businesses and sole proprietors both count. eBay also looks at account standing (its risk and policy requirements) and at your categories; some categories or formats need extra approval, and meeting the requirements does not guarantee access ( eBay: how to become an eBay Live seller ).
+
+How to apply.
+
+- Go to the eBay Live seller page.
+- Sign in with your eBay business account, or register and set up a seller account if you are new to selling.
+- Check your eligibility status. You either get access to Live Studio to start onboarding, or you go on a waitlist and eBay emails you when live selling opens to you.
+Fees. On eBay's US fee page, eBay Live has no listing fees at the moment. The commission is 6% for most categories and 4% for coins, bullion and sneakers, capped at $100 per item, plus payment processing of 2.9% + $0.30 per order. Commission is charged on the total sale amount, including shipping and sales tax. Fees change, so check eBay's Live fee page before your first show.
+
+## Setting up your first show
+
+eBay's own guides for a first show follow the same order: create the event, prepare the listings, promote it, then go live ( eBay: reference guides for your first show ).
+
+- Create an event in Live Studio. Pick a date and time so buyers can find and follow the show.
+- Add your listings and order the lineup. Live Studio is where you add listings and organize your lineup; you go live, show items and run auctions from Stream manager ( eBay help ).
+- Promote the show. eBay suggests giving viewers a reason to tune in each time, even if you stream regularly ( eBay: live selling best practices ).
+- Check the setup. eBay recommends clear lighting, a steady camera and audio that is easy to hear. You can also block individual buyers or set buyer requirements, such as shipping location or a history of unpaid items ( eBay Live FAQ ).
+- Get the labels ready. Have numbered boxes or bags at hand, one per buyer. If you use Live Labels, pick eBay Live in its side panel, allow it to read ebay.com, and press Start test under “Test before your first show”: you watch any eBay Live show for about 2 minutes, see the sales it catches, and nothing prints.
+
+## Labeling and packing what sells
+
+Items sell fast in a live show, so mark each one with the buyer the moment it sells. Otherwise you are matching items to usernames after the show.
+
+- By hand. Write the buyer's username and a box number on a sticker and put the item in that buyer's box.
+- With Live Labels. Open your own show's page on ebay.com in Chrome on your computer and keep that tab open while you sell. With auto-print on, each auction that ends prints a sorting label with the lot number, the winner, the item, the winning bid and a box number. A buyer's first item gets the next free box number and everything else they win in the show gets the same one. Buy It Now sales on eBay Live are not read yet ; print those from Print a label by hand in the side panel. The full setup is in print a label for every eBay Live auction.
+After the show. eBay says sellers use Seller Hub and Stream manager to review sales, manage orders and buy postage labels ( eBay help ). eBay also points sellers to video receipts, clips of the moment a sold item was pinned in your stream, which you find when you review a completed sale ( eBay: live selling best practices ). Pack box by box: every item in a box belongs to one buyer, so you check it against that buyer's order and add the shipping label. How to pack a live show by box number walks through it.
+
+A sorting label is not postage. Live Labels prints the label that tells you whose item it is; the shipping label still comes from eBay. See sorting labels vs shipping labels for the difference.
+
+## Sources
+
+Read December 23, 2026. eBay Live rules and fees change; eBay's pages are the final word.
+
+- eBay Live FAQ
+- eBay Community (eBay staff): How to become an eBay Live seller
+- eBay Community (eBay staff): Reference guides for your first show
+- eBay Community (eBay staff): Live selling best practices
+- eBay help: Livestream selling on eBay Live
+- eBay: Selling fees on eBay Live (US)
+- Live Labels eBay Live setup steps (extension code, lib/onboarding.js and content/detector.js)
+
+## Frequently asked questions
+
+### Who can sell on eBay Live?
+
+Eligible professional sellers with an eBay business selling account in the US, UK, Canada, Germany, France or Italy, or a Pro subscription in Australia, whose account is in good standing and whose categories are supported. eBay may put you on a waitlist first.
+
+### How do I apply to sell on eBay Live?
+
+Go to the eBay Live seller page, sign in with your business account (or register one), and check your eligibility status. You either get access to Live Studio or join a waitlist and get an email when it opens to you.
+
+### How much does eBay Live charge sellers?
+
+On eBay's US fee page there are no listing fees at the moment; the commission is 6% for most categories and 4% for coins, bullion and sneakers, capped at $100 per item, plus 2.9% + $0.30 per order for payment processing. Check eBay's fee page, as fees change.
+
+### Can I sell Buy It Now items on eBay Live?
+
+Yes. eBay Live shows can run live auctions and Buy It Now listings. Live Labels prints a label for each auction that ends; it does not read Buy It Now sales on eBay Live yet, so print those by hand from its side panel.
+
+### Does Live Labels work on a phone or in the eBay app?
+
+No. Live Labels is a Chrome extension, so it runs in Chrome on a computer. Open your show's page on ebay.com in Chrome on that computer and keep the tab open while you sell.
+
+### Is Live Labels made by eBay?
+
+No. Live Labels is an independent Chrome extension by Element 79/47, LLC and is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark.
+
+## More guides
+
+- Best label printers for Whatnot sellers (2026)
+- How to organize Whatnot orders after a live show
+- Live Labels vs LiveLabel Pro: not the same extension
+- Live Labels vs Printly: price and features
+- Live Labels vs WhatLabels: price and features
+- Label printers for live selling
+- Whatnot sorting labels vs shipping labels
+- How to auto-print labels during a Whatnot live show
+- Live Labels troubleshooting
+- Live Labels home: features, printers and pricing
+
+## Let the labels print themselves
+
+Up to 30 days. Start with your email, no card needed. Then $10/month or $99/year, unlimited labels.
 
 ---
 Source: https://livelabels.app/organize-whatnot-orders-after-live-show.html
@@ -361,6 +486,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with Wh
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - Best label printers for Whatnot sellers (2026)
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -455,6 +581,7 @@ No. The names are similar, but the products and makers are separate. Live Labels
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs Printly: price and features
 - Live Labels vs WhatLabels: price and features
@@ -558,6 +685,7 @@ No. Live Labels is made by Element 79/47, LLC. Printly is a separate product fro
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs WhatLabels: price and features
@@ -663,6 +791,7 @@ No. Live Labels is made by Element 79/47, LLC. WhatLabels is a separate product 
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -779,6 +908,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with, e
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -885,6 +1015,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with, e
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1001,6 +1132,7 @@ No. Live Labels is made by Element 79/47, LLC. NotBot is made by MellowState. Li
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1124,6 +1256,7 @@ No. Printer brand names belong to their owners and are used only to describe com
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1299,6 +1432,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1423,6 +1557,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1513,6 +1648,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1596,6 +1732,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1675,6 +1812,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1751,6 +1889,7 @@ Free for 14 days or your first 3 show days, whichever is longer, up to 30 days, 
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1852,6 +1991,7 @@ One-on-one: Live Labels vs Hot-Label · vs NotBot · vs WhatLabels · vs Printly
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -1945,6 +2085,7 @@ Install Live Labels from the Chrome Web Store, run the two-minute setup wizard t
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -2034,6 +2175,7 @@ Yes. Live Labels, Hot-Label, WhatLabels and NotBot each list both Whatnot and eB
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features
@@ -2114,6 +2256,7 @@ Free for 14 days or your first 3 show days, whichever is longer, up to 30 days, 
 
 ## More guides
 
+- How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
 - Live Labels vs Printly: price and features

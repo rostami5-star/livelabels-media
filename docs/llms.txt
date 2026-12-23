@@ -49,6 +49,7 @@ Made by Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
 
 ## Guides
 
+- [How to sell on eBay Live: a beginner's guide](https://livelabels.app/how-to-sell-on-ebay-live.html): Who can sell on eBay Live, how to apply, fees, first-show setup, and labeling and packing auction sales.
 - [How to organize Whatnot orders after a live show](https://livelabels.app/organize-whatnot-orders-after-live-show.html): before, during and after the show: numbered boxes, one label per sale, Smart Bundling, packing and shipping, with Whatnot sources
 - [Live Labels vs LiveLabel Pro: not the same extension](https://livelabels.app/live-labels-vs-livelabel-pro.html): two different extensions with similar names, makers, platforms and price
 - [Live Labels vs Printly: price and features](https://livelabels.app/live-labels-vs-printly.html): Chrome-only printing vs desktop print agent, prices, trials, sourced
