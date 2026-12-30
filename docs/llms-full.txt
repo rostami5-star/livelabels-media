@@ -49,6 +49,7 @@ Made by Element 79/47, LLC (Acworth, Georgia). Contact: info@element7947.com.
 
 ## Guides
 
+- [Best label printer for eBay sellers: shipping and eBay Live](https://livelabels.app/ebay-label-printer.html): Printers for eBay shipping labels (4 × 6, 8 × 11, 2 × 7 USPS) and eBay Live sorting labels; Live Labels reads eBay Live auctions, Buy It Now not yet; no postage.
 - [How to sell on eBay Live: a beginner's guide](https://livelabels.app/how-to-sell-on-ebay-live.html): Who can sell on eBay Live, how to apply, fees, first-show setup, and labeling and packing auction sales.
 - [How to organize Whatnot orders after a live show](https://livelabels.app/organize-whatnot-orders-after-live-show.html): before, during and after the show: numbered boxes, one label per sale, Smart Bundling, packing and shipping, with Whatnot sources
 - [Live Labels vs LiveLabel Pro: not the same extension](https://livelabels.app/live-labels-vs-livelabel-pro.html): two different extensions with similar names, makers, platforms and price
@@ -240,6 +241,7 @@ Rated 5.0 on the Chrome Web Store.
 
 ### Run and pack your show
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Whatnot sorting labels vs shipping labels: what each one does
@@ -273,6 +275,127 @@ Packing, printing and show tips every week on Instagram @livelabels.app, TikTok 
 ## Let the labels print themselves
 
 Free for 14 days or your first 3 show days, whichever is longer, up to 30 days. Start with your email, no card required.
+
+---
+Source: https://livelabels.app/ebay-label-printer.html
+
+← Live Labels
+
+# Best label printer for eBay sellers: shipping and eBay Live
+
+By Element 79/47, LLC, the maker of Live Labels. Updated December 30, 2026.
+
+The best label printer for eBay is a 4-inch thermal printer that prints from your computer. eBay sells shipping labels in 4 × 6 inch, 8 × 11 inch and, for USPS, 2 × 7 inch formats, and a 4-inch printer handles the 4 × 6 one. Below are the printers Live Labels has built-in settings for, with no rankings.
+
+Up to 30 days. Start with your email, no card needed. Then $10/month or $99/year, unlimited labels.
+
+Your shop logo here
+
+@cardqueen88
+
+Pokémon Scarlet & Violet booster pack
+
+Lot #23 $14.00 10:43 PM
+
+Box 7
+
+Box 7 is this buyer's box for the whole show. Everything they win prints with the same number.
+
+## Printers that work
+
+eBay says you can print a shipping label on your home printer or on a label printer. When you buy a label on eBay you choose a print format: 8 × 11 in, 4 × 6 in, or 2 × 7 in (the last one for USPS only). Pick the format before you buy, because eBay says the label size can only be changed before the label is purchased ( eBay help: printing and canceling shipping labels ).
+
+A regular inkjet or laser printer prints the 8 × 11 in format. A 4-inch thermal label printer prints the 4 × 6 in format with no ink and no cutting, which is why it suits sellers who ship often. The same thermal printer can also print small sorting labels, if you sell on eBay Live.
+
+These are the printer types in the Live Labels setup wizard, in the order the wizard lists them. It is not a ranking. The wizard picks settings from the printer's name, prints test labels so you can confirm, and tries the next printer language if a printer prints code instead of a label.
+
+| Printer (as named in the wizard) | How Live Labels prints to it first |
+| KNAON (Y41 and others) | TSPL; default label size 2″ × 1″ |
+| JADENS, Rongta, MUNBYN, POLONO | TSPL |
+| Nelko (PL70e and other 4″ models) | TSPL |
+| Phomemo (PM-241, D520 and other 4″ models) | TSPL, then ESC/POS, then the printer's driver |
+| Mini label makers with a computer driver (Phomemo M110 / M220 and similar) | The printer's driver |
+| Arkscan (2054A), iDPRT | TSPL |
+| Itari, Vretti, OFFNOVA, MFLABEL, BESTEASY | TSPL |
+| Xprinter, BEEPRT, Gainscha, HPRT, TSC | TSPL |
+| Rollo | The printer's driver, then TSPL, then EPL |
+| Zebra LP / TLP 2844 (older) | EPL |
+| Zebra ZD, GK, GX, GC, ZP | ZPL |
+| DYMO LabelWriter | The printer's driver |
+| Brother QL | The printer's driver; default label size 62 × 29 mm |
+| Receipt-style label printers (ESC/POS) | ESC/POS, then TSPL, then the driver |
+| Other thermal label printers | TSPL, then the other languages |
+| Inkjet, laser or anything else | The printer's driver, through Chrome's print dialog |
+Printers that won't work from a computer. Some mini label makers only print from their own phone app, for example the Phomemo D30 and NIIMBOT models. A computer can't send them anything, so no Chrome extension can print to them, Live Labels included. Before you buy, check that the maker offers a Windows or Mac driver, or that the printer connects over USB.
+
+On Windows, a printer's own driver often holds the USB connection. Live Labels then says Chrome can't use the printer directly, and you print through Chrome's print dialog or QZ Tray instead. More on connections: label printers for live selling.
+
+## Shipping labels vs eBay Live sorting labels
+
+A shipping label carries the postage and the buyer's address, and you buy it from eBay. For eBay Live, eBay says paid orders show as “Paid – wait to ship” for 8 hours after the show's scheduled start time. After that they move to “Awaiting Shipment” in Seller Hub, where you can combine orders and print shipping labels ( eBay help: livestream selling with eBay Live ). You can reprint a label at no extra cost within 7 days of buying it, and cancel an unused USPS, FedEx or UPS label within 28 days ( eBay help ).
+
+A sorting label goes on the item the moment it sells in the show, so you know whose it is when you pack hours later. Live Labels prints one for each eBay Live auction that ends, with the lot number, the winner, the item, the winning bid, a box number and your logo. A buyer's first win gets the next free box number and every later win in the show gets the same one, so each box holds one buyer's items. Buy It Now sales on eBay Live are not read yet ; print those from “Print a label by hand” in the side panel. Live Labels does not buy or print postage.
+
+The two fit together: sort during the show with sorting labels, then pack box by box and add the shipping label from Seller Hub. If you print through PrintNode, Live Labels can also send a downloaded shipping-label PDF to the printer automatically (the option “Also auto-print downloaded shipping-label PDFs” in the side panel). With other print methods, Live Labels shows a notice to open the downloaded file and print it. The full difference is on sorting labels vs shipping labels.
+
+## Turning on eBay Live and best sizes
+
+- Set up the printer. Add Live Labels to Chrome and run the setup wizard: pick your printer, pick a label size and print a test label.
+- Pick eBay Live. When the side panel asks where you sell, choose eBay Live and allow Chrome to read ebay.com.
+- Open your show. Open your own show's page on ebay.com in Chrome on your computer (the page your buyers watch) and keep that tab open while you sell. If it was already open, reload it once.
+- Test first. Press “Start test” under “Test before your first show” and watch any eBay Live show for about 2 minutes. You see the sales it catches, and nothing prints.
+- Go live with Auto-print on. Each auction that ends prints a sorting label.
+Sizes. For eBay shipping labels, 4 × 6 in is the thermal-printer format. For sorting labels, small is better: 2″ × 1″ and 2.25″ × 1.25″ are common, and Live Labels prints any size from 2″ × 1″ up to 4″ × 6″, or a custom size. With one 4-inch printer you either swap to a smaller roll for the show, if the printer takes one, or print sorting labels on 4 × 6 stock. With two printers, keep the small roll in one for the show and 4 × 6 labels in the other for shipping. The full eBay Live setup is in print a label for every eBay Live auction, and how to sell on eBay Live covers getting started on eBay's side.
+
+## Sources
+
+- eBay help: Printing and canceling shipping labels
+- eBay help: Livestream selling with eBay Live
+- Live Labels setup wizard printer list and eBay Live steps (extension code, lib/printers.js and lib/onboarding.js)
+
+## Frequently asked questions
+
+### What label printer do I need for eBay?
+
+Any printer that prints from your computer can print eBay shipping labels in the 8 × 11 in format. A 4-inch thermal label printer prints the 4 × 6 in format with no ink. This page lists the thermal printers Live Labels has built-in settings for, without ranking them.
+
+### What size are eBay shipping labels?
+
+When you buy a label, eBay offers 8 × 11 in, 4 × 6 in, or 2 × 7 in for USPS only. Choose the size before you buy: eBay says it can't be changed after the label is purchased.
+
+### Can I use a Phomemo D30 or NIIMBOT for eBay labels?
+
+Not from a computer. Those mini label makers only print from their phone app, so a Chrome extension can't reach them. Phomemo's 4″ models and the M110 / M220 with a computer driver do work with Live Labels.
+
+### Does Live Labels print eBay shipping labels?
+
+No. Live Labels prints sorting labels during eBay Live shows and doesn't buy postage. You buy shipping labels from eBay. If you print through PrintNode, Live Labels can send a downloaded shipping-label PDF to your printer automatically; otherwise it shows a notice to open and print the file.
+
+### Does Live Labels read Buy It Now sales on eBay Live?
+
+Not yet. It prints a label for each eBay Live auction that ends. Print Buy It Now sales by hand from the side panel.
+
+### Is Live Labels made by eBay?
+
+No. Live Labels is an independent Chrome extension made by Element 79/47, LLC. It is not affiliated with, endorsed by or sponsored by Whatnot, TikTok, eBay or Poshmark, or by any printer maker.
+
+## More guides
+
+- Best label printers for Whatnot sellers (2026)
+- How to sell on eBay Live: a beginner's guide
+- How to organize Whatnot orders after a live show
+- Live Labels vs LiveLabel Pro: not the same extension
+- Live Labels vs Printly: price and features
+- Live Labels vs WhatLabels: price and features
+- Label printers for live selling
+- Whatnot sorting labels vs shipping labels
+- How to auto-print labels during a Whatnot live show
+- Live Labels troubleshooting
+- Live Labels home: features, printers and pricing
+
+## Let the labels print themselves
+
+Up to 30 days. Start with your email, no card needed. Then $10/month or $99/year, unlimited labels.
 
 ---
 Source: https://livelabels.app/how-to-sell-on-ebay-live.html
@@ -372,6 +495,7 @@ No. Live Labels is an independent Chrome extension by Element 79/47, LLC and is 
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - Best label printers for Whatnot sellers (2026)
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -486,6 +610,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with Wh
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - Best label printers for Whatnot sellers (2026)
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -581,6 +706,7 @@ No. The names are similar, but the products and makers are separate. Live Labels
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs Printly: price and features
@@ -685,6 +811,7 @@ No. Live Labels is made by Element 79/47, LLC. Printly is a separate product fro
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -791,6 +918,7 @@ No. Live Labels is made by Element 79/47, LLC. WhatLabels is a separate product 
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -908,6 +1036,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with, e
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1015,6 +1144,7 @@ No. Live Labels is an independent Chrome extension and is not affiliated with, e
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1132,6 +1262,7 @@ No. Live Labels is made by Element 79/47, LLC. NotBot is made by MellowState. Li
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1256,6 +1387,7 @@ No. Printer brand names belong to their owners and are used only to describe com
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1432,6 +1564,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1557,6 +1690,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1648,6 +1782,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1732,6 +1867,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1812,6 +1948,7 @@ No. Live Labels is an independent tool and is not affiliated with, endorsed by o
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1889,6 +2026,7 @@ Free for 14 days or your first 3 show days, whichever is longer, up to 30 days, 
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -1991,6 +2129,7 @@ One-on-one: Live Labels vs Hot-Label · vs NotBot · vs WhatLabels · vs Printly
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -2085,6 +2224,7 @@ Install Live Labels from the Chrome Web Store, run the two-minute setup wizard t
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -2175,6 +2315,7 @@ Yes. Live Labels, Hot-Label, WhatLabels and NotBot each list both Whatnot and eB
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
@@ -2256,6 +2397,7 @@ Free for 14 days or your first 3 show days, whichever is longer, up to 30 days, 
 
 ## More guides
 
+- Best label printer for eBay sellers: shipping and eBay Live
 - How to sell on eBay Live: a beginner's guide
 - How to organize Whatnot orders after a live show
 - Live Labels vs LiveLabel Pro: not the same extension
