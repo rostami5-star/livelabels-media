@@ -249,6 +249,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--teal); outline
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
 @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; padding-top: 32px; padding-bottom: 48px; } .hero .lead { font-size: 17px; } }
 /* The h1 keeps the keyword wording the SEO work relies on; the big slogan above it is display text */
+.hero .listing { display: inline-block; margin: 0 0 28px; color: var(--ink-text); font-size: 14px; line-height: 1.4; }
+.hero .listing img { display: block; width: 300px; max-width: 100%; height: auto; border-radius: 12px; margin-bottom: 8px; }
 .hero .slogan { font-size: clamp(36px, 5vw, 60px); line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 20px; max-width: 13ch; color: var(--ink-text); }
 .hero h1.platforms { margin: 0 0 12px; color: var(--ink-text); font: 500 18px/1.5 Inter, sans-serif; text-wrap: balance; }
 .hero .lead { font-size: 18px; color: var(--ink-muted); margin: 0 0 28px; max-width: 34em; }
@@ -419,6 +421,7 @@ td:first-child { font-weight: 500; }
 <section class="hero">
 <div class="wrap hero-grid">
 <div class="hero-copy">
+<a class="listing" href="https://whatnottools.com/apps/live-labels" target="_blank" rel="noopener"><img src="img/whatnottools-listing.webp" alt="Live Labels listing on WhatnotTools: auto-prints a label with buyer and box number for every sale in your live show, from $10/mo" width="960" height="412">Listed on WhatnotTools, an independent directory</a>
 <p class="slogan">Every sale in your live show prints its own label</p>
 <h1 class="platforms">Auto-print sale labels for Whatnot, TikTok Shop, eBay Live and Poshmark shows</h1>
 <p class="lead"><strong>Live Labels is a Chrome extension for live sellers.</strong> The moment an item sells, your thermal printer prints the lot number, the buyer, the item, the price, the buyer's box number and your shop logo. No typing, no sticky notes, no sorting out who bought what after the show.</p>
